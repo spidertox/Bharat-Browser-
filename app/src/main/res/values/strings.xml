@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & Navigation -->
+    <string name="app_name">Bharat Browser</string>
+    <string name="tagline">Apni Bhasha, Apna Internet</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tabs">Tabs</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_history">History</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_gov_hub">Gov Hub</string>
+    <string name="nav_student">Student</string>
+    <string name="nav_farmer">Farmer</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_back">Back</string>
+    <string name="nav_forward">Forward</string>
+    <string name="nav_refresh">Refresh</string>
+    <string name="nav_menu">Menu</string>
+
+    <!-- Home -->
+    <string name="search_hint">Search or enter web address</string>
+    <string name="voice_search">Voice search</string>
+    <string name="voice_search_prompt">Speak now to search</string>
+    <string name="quick_shortcuts">Quick Shortcuts</string>
+    <string name="recent">Recent</string>
+    <string name="recent_sites">Recent Sites</string>
+    <string name="greeting">Namaste! Ready to explore</string>
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="add_shortcut">Add Shortcut</string>
+    <string name="data_saved_banner">Data Saver active — saving mobile data</string>
+
+    <!-- Browser -->
+    <string name="loading">Loading…</string>
+    <string name="page_loading">Loading page…</string>
+    <string name="ssl_secure">Connection is secure</string>
+    <string name="ssl_insecure">Connection is not secure</string>
+    <string name="ssl_warning_title">Connection is not private</string>
+    <string name="ssl_warning_message">The security certificate for this site could not be verified. Attackers might be trying to steal your information.</string>
+    <string name="ssl_go_back">Go Back</string>
+    <string name="ssl_proceed_unsafe">Proceed Anyway (Unsafe)</string>
+    <string name="desktop_mode">Desktop site</string>
+    <string name="mobile_mode">Mobile site</string>
+    <string name="find_in_page">Find in page</string>
+    <string name="find_hint">Search on this page…</string>
+    <string name="find_no_matches">No matches found</string>
+    <string name="new_tab">New tab</string>
+    <string name="incognito_tab">New incognito tab</string>
+    <string name="share">Share</string>
+    <string name="copy_url">Copy link</string>
+    <string name="url_copied">Link copied to clipboard</string>
+    <string name="open_in_external">Open in external app</string>
+    <string name="reload_page">Reload</string>
+    <string name="stop_loading">Stop</string>
+    <string name="enter_url_or_search">Type a URL or search query</string>
+    <string name="site_permissions">Site permissions</string>
+
+    <!-- Tabs -->
+    <string name="tab_count">%1$d open tabs</string>
+    <string name="tabs_title">Open Tabs</string>
+    <string name="close_tab">Close tab</string>
+    <string name="close_all">Close all</string>
+    <string name="close_all_confirm">Close all open tabs?</string>
+    <string name="incognito">Incognito</string>
+    <string name="incognito_description">Pages you view in incognito tabs will not be saved in your browsing history, cookies, or search history after you close them.</string>
+    <string name="normal_tabs">Standard</string>
+    <string name="incognito_tabs">Incognito</string>
+    <string name="no_tabs">No open tabs</string>
+    <string name="switch_to_tab">Switch to tab</string>
+    <string name="tab_closed">Tab closed</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks">Bookmarks</string>
+    <string name="add_bookmark">Add bookmark</string>
+    <string name="edit_bookmark">Edit bookmark</string>
+    <string name="delete_bookmark">Delete bookmark</string>
+    <string name="no_bookmarks">No bookmarks yet</string>
+    <string name="no_bookmarks_desc">Save your favourite websites here for quick one-tap access.</string>
+    <string name="bookmark_added">Bookmark saved</string>
+    <string name="bookmark_updated">Bookmark updated</string>
+    <string name="bookmark_deleted">Bookmark deleted</string>
+    <string name="folder">Folder</string>
+    <string name="all_bookmarks">All Bookmarks</string>
+    <string name="bookmark_title">Title</string>
+    <string name="bookmark_url">URL</string>
+    <string name="new_folder">New folder</string>
+
+    <!-- History -->
+    <string name="browsing_history">Browsing History</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_all">Clear all</string>
+    <string name="no_history">No browsing history</string>
+    <string name="no_history_desc">Websites you visit will appear here unless you browse in Incognito mode.</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="this_week">This week</string>
+    <string name="older">Older</string>
+    <string name="delete_confirm">Are you sure you want to delete this item?</string>
+    <string name="history_cleared">Browsing history cleared</string>
+    <string name="search_history">Search history</string>
+
+    <!-- Downloads -->
+    <string name="downloads">Downloads</string>
+    <string name="no_downloads">No downloads yet</string>
+    <string name="no_downloads_desc">Files, documents, and media you download will appear here.</string>
+    <string name="download_started">Download started</string>
+    <string name="download_in_progress">Downloading…</string>
+    <string name="download_complete">Download complete</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_paused">Download paused</string>
+    <string name="retry">Retry</string>
+    <string name="open_file">Open file</string>
+    <string name="share_file">Share file</string>
+    <string name="delete_download">Delete download</string>
+    <string name="cancel_download">Cancel download</string>
+    <string name="file_not_found">File no longer exists on device</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="general">General</string>
+    <string name="privacy_security">Privacy &amp; Security</string>
+    <string name="language">Language</string>
+    <string name="search_engine">Search engine</string>
+    <string name="choose_search_engine">Choose search engine</string>
+    <string name="theme">Theme</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="system">System default</string>
+    <string name="clear_data">Clear browsing data</string>
+    <string name="clear_browsing_data">Clear browsing data</string>
+    <string name="clear_cookies">Clear cookies</string>
+    <string name="clear_cache">Clear cache</string>
+    <string name="clear_form_data">Clear form data</string>
+    <string name="data_cleared">Selected browsing data cleared</string>
+    <string name="font_size">Font size</string>
+    <string name="font_size_preview">The quick brown fox jumps over the lazy dog.</string>
+    <string name="data_saver">Data Saver</string>
+    <string name="data_saver_desc">Use cached pages when available to reduce mobile data usage</string>
+    <string name="javascript_enabled">Enable JavaScript</string>
+    <string name="block_third_party_cookies">Block third-party cookies</string>
+    <string name="safe_browsing">Safe Browsing protection</string>
+    <string name="homepage">Homepage</string>
+    <string name="about">About Bharat Browser</string>
+    <string name="version">Version %1$s</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="open_source_licenses">Open Source Licenses</string>
+
+    <!-- Ad Block -->
+    <string name="ad_block">Ad Blocker</string>
+    <string name="ads_blocked">Ads blocked</string>
+    <string name="ads_blocked_count">%1$d ads &amp; trackers blocked</string>
+    <string name="enable_ad_block">Enable Ad Blocker</string>
+    <string name="ad_block_desc">Block intrusive ads, pop-ups, and third-party trackers on-device</string>
+    <string name="exceptions">Exceptions</string>
+    <string name="add_exception">Add exception</string>
+    <string name="remove_exception">Remove exception</string>
+    <string name="no_exceptions">No exception sites added</string>
+    <string name="enter_domain_hint">Enter domain (e.g. example.com)</string>
+    <string name="ad_block_info">Bharat Browser filters known ad and tracker domains locally using a built-in blocklist. No browsing data ever leaves your device.</string>
+
+    <!-- Government Hub -->
+    <string name="government_hub">Government Hub</string>
+    <string name="government_hub_desc">Verified links to official Indian public services</string>
+    <string name="identity">Identity &amp; Documents</string>
+    <string name="travel">Travel &amp; Railways</string>
+    <string name="finance">Finance &amp; Tax</string>
+    <string name="education">Education &amp; Skills</string>
+    <string name="welfare">Welfare &amp; Citizen Services</string>
+    <string name="health">Health &amp; Ayushman</string>
+    <string name="agriculture">Agriculture &amp; Rural</string>
+    <string name="verified_gov_badge">Official .gov.in Portal</string>
+    <string name="open_portal">Open portal</string>
+    <string name="search_services">Search government services…</string>
+    <string name="disclaimer">Disclaimer</string>
+    <string name="disclaimer_text">Bharat Browser is an independent browser and is not affiliated with any government entity. Links open official public portals directly in your browser.</string>
+
+    <!-- Student Mode -->
+    <string name="student_mode">Student Mode</string>
+    <string name="student_mode_desc">Distraction-free reading, notes, and exam portals</string>
+    <string name="notes">Notes</string>
+    <string name="create_note">Create note</string>
+    <string name="edit_note">Edit note</string>
+    <string name="delete_note">Delete note</string>
+    <string name="note_title">Note title</string>
+    <string name="note_content">Write your study notes here…</string>
+    <string name="no_notes">No study notes yet</string>
+    <string name="saved_pages">Saved pages</string>
+    <string name="no_saved_pages">No saved pages for offline reading</string>
+    <string name="reading_mode">Reading Mode</string>
+    <string name="subjects">Subjects</string>
+    <string name="exam_prep">Exam Prep</string>
+    <string name="study_timer">Study Focus Timer</string>
+    <string name="ncert_resources">NCERT &amp; DIKSHA Resources</string>
+
+    <!-- Farmer Mode -->
+    <string name="farmer_mode">Farmer Mode</string>
+    <string name="farmer_mode_desc">Weather, mandi rates, crop advisories, and farmer schemes</string>
+    <string name="weather">Weather</string>
+    <string name="weather_forecast">7-Day Forecast</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind_speed">Wind Speed</string>
+    <string name="mandi_prices">Mandi Prices</string>
+    <string name="crop_info">Crop Info</string>
+    <string name="select_state">Select State</string>
+    <string name="select_district">Select District</string>
+    <string name="schemes">Government Schemes</string>
+    <string name="msp_rates">MSP Rates</string>
+    <string name="soil_health">Soil Health Card</string>
+    <string name="kisan_helpline">Kisan Call Centre (1800-180-1551)</string>
+    <string name="last_updated">Last updated: %1$s</string>
+
+    <!-- Languages -->
+    <string name="choose_language">Choose Language</string>
+    <string name="select_language_desc">Select your preferred display language for Bharat Browser</string>
+    <string name="apply">Apply</string>
+    <string name="language_changed">Language updated</string>
+    <string name="app_language">App Language</string>
+    <string name="system_default_language">Follow system language</string>
+
+    <!-- Onboarding -->
+    <string name="welcome">Welcome to Bharat Browser</string>
+    <string name="welcome_subtitle">Fast, private, and built for India in your own language.</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="feature_1_title">Browse in Your Language</string>
+    <string name="feature_1_desc">Seamless support for Hindi, Bengali, Marathi, Tamil, Telugu, and more Indian languages.</string>
+    <string name="feature_2_title">Government Services Hub</string>
+    <string name="feature_2_desc">Verified one-tap access to DigiLocker, Aadhaar, IRCTC, UPI, and citizen portals.</string>
+    <string name="feature_3_title">Built-in Ad &amp; Tracker Shield</string>
+    <string name="feature_3_desc">Save mobile data and browse faster with on-device ad blocking and strict privacy controls.</string>
+    <string name="feature_4_title">Student &amp; Farmer Modes</string>
+    <string name="feature_4_desc">Dedicated tools for study notes, exam prep, mandi prices, weather, and kisan schemes.</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="done">Done</string>
+    <string name="confirm">Confirm</string>
+    <string name="error">Something went wrong</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="no_internet_desc">Check your mobile data or Wi-Fi connection and try again.</string>
+    <string name="empty">Nothing to show here</string>
+    <string name="search">Search</string>
+    <string name="clear">Clear</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>

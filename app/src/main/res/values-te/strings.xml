@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & Navigation -->
+    <string name="app_name">భారత్ బ్రౌజర్</string>
+    <string name="tagline">మన భాష, మన ఇంటర్నెట్</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_tabs">ట్యాబ్‌లు</string>
+    <string name="nav_bookmarks">బుక్‌మార్క్‌లు</string>
+    <string name="nav_history">చరిత్ర</string>
+    <string name="nav_downloads">డౌన్‌లోడ్‌లు</string>
+    <string name="nav_gov_hub">ప్రభుత్వ హబ్</string>
+    <string name="nav_student">విద్యార్థి</string>
+    <string name="nav_farmer">రైతు</string>
+    <string name="nav_settings">సెట్టింగ్‌లు</string>
+    <string name="nav_back">వెనుకకు</string>
+    <string name="nav_forward">ముందుకు</string>
+    <string name="nav_refresh">రిఫ్రెష్</string>
+    <string name="nav_menu">మెనూ</string>
+
+    <!-- Home -->
+    <string name="search_hint">వెతకండి లేదా వెబ్ చిరునామా నమోదు చేయండి</string>
+    <string name="voice_search">వాయిస్ శోధన</string>
+    <string name="voice_search_prompt">వెతకడానికి ఇప్పుడే మాట్లాడండి</string>
+    <string name="quick_shortcuts">త్వరిత షార్ట్‌కట్‌లు</string>
+    <string name="recent">ఇటీవలి</string>
+    <string name="recent_sites">ఇటీవలి వెబ్‌సైట్‌లు</string>
+    <string name="greeting">నమస్తే! బ్రౌజ్ చేయడానికి సిద్ధం</string>
+    <string name="greeting_morning">శుభోదయం</string>
+    <string name="greeting_afternoon">శుభ మధ్యాహ్నం</string>
+    <string name="greeting_evening">శుభ సాయంత్రం</string>
+    <string name="add_shortcut">షార్ట్‌కట్ జోడించు</string>
+    <string name="data_saved_banner">డేటా సేవర్ ఆన్‌లో ఉంది — మొబైల్ డేటా ఆదా అవుతోంది</string>
+
+    <!-- Browser -->
+    <string name="loading">లోడ్ అవుతోంది…</string>
+    <string name="page_loading">పేజీ లోడ్ అవుతోంది…</string>
+    <string name="ssl_secure">కనెక్షన్ సురక్షితంగా ఉంది</string>
+    <string name="ssl_insecure">కనెక్షన్ సురక్షితంగా లేదు</string>
+    <string name="ssl_warning_title">కనెక్షన్ ప్రైవేట్‌గా లేదు</string>
+    <string name="ssl_warning_message">ఈ సైట్ భద్రతా ధృవీకరణపత్రాన్ని ధృవీకరించలేకపోయాము. దాడి చేసేవారు మీ సమాచారాన్ని దొంగిలించడానికి ప్రయత్నిస్తుండవచ్చు.</string>
+    <string name="ssl_go_back">వెనుకకు వెళ్ళండి</string>
+    <string name="ssl_proceed_unsafe">అయినా ముందుకు వెళ్ళండి (అసురక్షితం)</string>
+    <string name="desktop_mode">డెస్క్‌టాప్ సైట్</string>
+    <string name="mobile_mode">మొబైల్ సైట్</string>
+    <string name="find_in_page">పేజీలో వెతకండి</string>
+    <string name="find_hint">ఈ పేజీలో వెతకండి…</string>
+    <string name="find_no_matches">సరిపోలికలు కనుగొనబడలేదు</string>
+    <string name="new_tab">కొత్త ట్యాబ్</string>
+    <string name="incognito_tab">కొత్త అజ్ఞాత ట్యాబ్</string>
+    <string name="share">షేర్ చేయండి</string>
+    <string name="copy_url">లింక్ కాపీ చేయండి</string>
+    <string name="url_copied">లింక్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది</string>
+    <string name="open_in_external">బాహ్య యాప్‌లో తెరవండి</string>
+    <string name="reload_page">మళ్ళీ లోడ్ చేయండి</string>
+    <string name="stop_loading">ఆపండి</string>
+    <string name="enter_url_or_search">URL లేదా శోధన పదాన్ని టైప్ చేయండి</string>
+    <string name="site_permissions">సైట్ అనుమతులు</string>
+
+    <!-- Tabs -->
+    <string name="tab_count">%1$d తెరిచిన ట్యాబ్‌లు</string>
+    <string name="tabs_title">తెరిచిన ట్యాబ్‌లు</string>
+    <string name="close_tab">ట్యాబ్ మూసివేయండి</string>
+    <string name="close_all">అన్నీ మూసివేయండి</string>
+    <string name="close_all_confirm">తెరిచిన అన్ని ట్యాబ్‌లను మూసివేయాలా?</string>
+    <string name="incognito">అజ్ఞాత మోడ్</string>
+    <string name="incognito_description">అజ్ఞాత ట్యాబ్‌లలో మీరు చూసే పేజీలు వాటిని మూసివేసిన తర్వాత మీ బ్రౌజింగ్ చరిత్ర, కుకీలు లేదా శోధన చరిత్రలో సేవ్ చేయబడవు.</string>
+    <string name="normal_tabs">సాధారణం</string>
+    <string name="incognito_tabs">అజ్ఞాతం</string>
+    <string name="no_tabs">తెరిచిన ట్యాబ్‌లు లేవు</string>
+    <string name="switch_to_tab">ట్యాబ్‌కు మారండి</string>
+    <string name="tab_closed">ట్యాబ్ మూసివేయబడింది</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks">బుక్‌మార్క్‌లు</string>
+    <string name="add_bookmark">బుక్‌మార్క్ జోడించు</string>
+    <string name="edit_bookmark">బుక్‌మార్క్ సవరించు</string>
+    <string name="delete_bookmark">బుక్‌మార్క్ తొలగించు</string>
+    <string name="no_bookmarks">ఇంకా బుక్‌మార్క్‌లు లేవు</string>
+    <string name="no_bookmarks_desc">ఒకే ట్యాప్‌లో త్వరగా తెరవడానికి మీకు ఇష్టమైన వెబ్‌సైట్‌లను ఇక్కడ సేవ్ చేయండి.</string>
+    <string name="bookmark_added">బుక్‌మార్క్ సేవ్ చేయబడింది</string>
+    <string name="bookmark_updated">బుక్‌మార్క్ నవీకరించబడింది</string>
+    <string name="bookmark_deleted">బుక్‌మార్క్ తొలగించబడింది</string>
+    <string name="folder">ఫోల్డర్</string>
+    <string name="all_bookmarks">అన్ని బుక్‌మార్క్‌లు</string>
+    <string name="bookmark_title">శీర్షిక</string>
+    <string name="bookmark_url">URL</string>
+    <string name="new_folder">కొత్త ఫోల్డర్</string>
+
+    <!-- History -->
+    <string name="browsing_history">బ్రౌజింగ్ చరిత్ర</string>
+    <string name="clear_history">చరిత్రను క్లియర్ చేయండి</string>
+    <string name="clear_all">అన్నీ క్లియర్ చేయండి</string>
+    <string name="no_history">బ్రౌజింగ్ చరిత్ర లేదు</string>
+    <string name="no_history_desc">మీరు అజ్ఞాత మోడ్‌లో బ్రౌజ్ చేయకపోతే మీరు సందర్శించే వెబ్‌సైట్‌లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="today">ఈ రోజు</string>
+    <string name="yesterday">నిన్న</string>
+    <string name="this_week">ఈ వారం</string>
+    <string name="older">పాతవి</string>
+    <string name="delete_confirm">మీరు ఖచ్చితంగా ఈ అంశాన్ని తొలగించాలనుకుంటున్నారా?</string>
+    <string name="history_cleared">బ్రౌజింగ్ చరిత్ర క్లియర్ చేయబడింది</string>
+    <string name="search_history">చరిత్రలో వెతకండి</string>
+
+    <!-- Downloads -->
+    <string name="downloads">డౌన్‌లోడ్‌లు</string>
+    <string name="no_downloads">ఇంకా డౌన్‌లోడ్‌లు లేవు</string>
+    <string name="no_downloads_desc">మీరు డౌన్‌లోడ్ చేసిన ఫైల్‌లు, పత్రాలు మరియు మీడియా ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="download_started">డౌన్‌లోడ్ ప్రారంభమైంది</string>
+    <string name="download_in_progress">డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="download_complete">డౌన్‌లోడ్ పూర్తయింది</string>
+    <string name="download_failed">డౌన్‌లోడ్ విఫలమైంది</string>
+    <string name="download_paused">డౌన్‌లోడ్ నిలిపివేయబడింది</string>
+    <string name="retry">మళ్ళీ ప్రయత్నించండి</string>
+    <string name="open_file">ఫైల్ తెరవండి</string>
+    <string name="share_file">ఫైల్ షేర్ చేయండి</string>
+    <string name="delete_download">డౌన్‌లోడ్ తొలగించండి</string>
+    <string name="cancel_download">డౌన్‌లోడ్ రద్దు చేయండి</string>
+    <string name="file_not_found">ఫైల్ ఇకపై పరికరంలో లేదు</string>
+
+    <!-- Settings -->
+    <string name="settings">సెట్టింగ్‌లు</string>
+    <string name="general">సాధారణం</string>
+    <string name="privacy_security">గోప్యత &amp; భద్రత</string>
+    <string name="language">భాష</string>
+    <string name="search_engine">శోధన ఇంజిన్</string>
+    <string name="choose_search_engine">శోధన ఇంజిన్‌ను ఎంచుకోండి</string>
+    <string name="theme">థీమ్</string>
+    <string name="light">లైట్ (వెలుతురు)</string>
+    <string name="dark">డార్క్ (చీకటి)</string>
+    <string name="system">సిస్టమ్ డిఫాల్ట్</string>
+    <string name="clear_data">బ్రౌజింగ్ డేటాను క్లియర్ చేయండి</string>
+    <string name="clear_browsing_data">బ్రౌజింగ్ డేటాను క్లియర్ చేయండి</string>
+    <string name="clear_cookies">కుకీలను క్లియర్ చేయండి</string>
+    <string name="clear_cache">కాష్‌ను క్లియర్ చేయండి</string>
+    <string name="clear_form_data">ఫారమ్ డేటాను క్లియర్ చేయండి</string>
+    <string name="data_cleared">ఎంచుకున్న బ్రౌజింగ్ డేటా క్లియర్ చేయబడింది</string>
+    <string name="font_size">ఫాంట్ పరిమాణం</string>
+    <string name="font_size_preview">మీ స్వంత భాషలో వేగవంతమైన మరియు సురక్షితమైన ఇంటర్నెట్‌ను ఆస్వాదించండి.</string>
+    <string name="data_saver">డేటా సేవర్</string>
+    <string name="data_saver_desc">మొబైల్ డేటాను ఆదా చేయడానికి అందుబాటులో ఉన్నప్పుడు కాష్ చేసిన పేజీలను ఉపయోగించండి</string>
+    <string name="javascript_enabled">JavaScript ను ప్రారంభించండి</string>
+    <string name="block_third_party_cookies">మూడవ పక్ష కుకీలను నిరోధించండి</string>
+    <string name="safe_browsing">సురక్షిత బ్రౌజింగ్ రక్షణ</string>
+    <string name="homepage">హోమ్‌పేజీ</string>
+    <string name="about">భారత్ బ్రౌజర్ గురించి</string>
+    <string name="version">వెర్షన్ %1$s</string>
+    <string name="privacy_policy">గోప్యతా విధానం</string>
+    <string name="open_source_licenses">ఓపెన్ సోర్స్ లైసెన్స్‌లు</string>
+
+    <!-- Ad Block -->
+    <string name="ad_block">యాడ్ బ్లాకర్</string>
+    <string name="ads_blocked">నిరోధించిన ప్రకటనలు</string>
+    <string name="ads_blocked_count">%1$d ప్రకటనలు &amp; ట్రాకర్లు నిరోధించబడ్డాయి</string>
+    <string name="enable_ad_block">యాడ్ బ్లాకర్‌ను ప్రారంభించండి</string>
+    <string name="ad_block_desc">పరికరంలోనే అంతరాయం కలిగించే ప్రకటనలు, పాప్-అప్‌లు మరియు ట్రాకర్లను నిరోధించండి</string>
+    <string name="exceptions">మినహాయింపులు</string>
+    <string name="add_exception">మినహాయింపు జోడించండి</string>
+    <string name="remove_exception">మినహాయింపు తొలగించండి</string>
+    <string name="no_exceptions">మినహాయింపు సైట్‌లు ఏవీ జోడించబడలేదు</string>
+    <string name="enter_domain_hint">డొమైన్‌ను నమోదు చేయండి (ఉదా. example.com)</string>
+    <string name="ad_block_info">భారత్ బ్రౌజర్ అంతర్నిర్మిత బ్లాక్‌లిస్ట్‌ను ఉపయోగించి పరికరంలోనే తెలిసిన ప్రకటన మరియు ట్రాకర్ డొమైన్‌లను ఫిల్టర్ చేస్తుంది. మీ బ్రౌజింగ్ డేటా ఎప్పుడూ పరికరం నుండి బయటకు వెళ్ళదు.</string>
+
+    <!-- Government Hub -->
+    <string name="government_hub">ప్రభుత్వ హబ్</string>
+    <string name="government_hub_desc">అధికారిక భారతీయ ప్రజా సేవలకు ధృవీకరించబడిన లింక్‌లు</string>
+    <string name="identity">గుర్తింపు &amp; పత్రాలు</string>
+    <string name="travel">ప్రయాణం &amp; రైల్వే</string>
+    <string name="finance">ఆర్థిక &amp; పన్ను</string>
+    <string name="education">విద్య &amp; నైపుణ్యాలు</string>
+    <string name="welfare">సంక్షేమం &amp; పౌర సేవలు</string>
+    <string name="health">ఆరోగ్యం &amp; ఆయుష్మాన్</string>
+    <string name="agriculture">వ్యవసాయం &amp; గ్రామీణ</string>
+    <string name="verified_gov_badge">అధికారిక .gov.in పోర్టల్</string>
+    <string name="open_portal">పోర్టల్ తెరవండి</string>
+    <string name="search_services">ప్రభుత్వ సేవలను వెతకండి…</string>
+    <string name="disclaimer">నిరాకరణ</string>
+    <string name="disclaimer_text">భారత్ బ్రౌజర్ ఒక స్వతంత్ర బ్రౌజర్ మరియు ఏ ప్రభుత్వ సంస్థతోనూ అనుబంధించబడలేదు. లింక్‌లు అధికారిక ప్రజా పోర్టల్‌లను నేరుగా మీ బ్రౌజర్‌లో తెరుస్తాయి.</string>
+
+    <!-- Student Mode -->
+    <string name="student_mode">విద్యార్థి మోడ్</string>
+    <string name="student_mode_desc">అంతరాయం లేని పఠనం, నోట్స్ మరియు పరీక్షా పోర్టల్స్</string>
+    <string name="notes">నోట్స్</string>
+    <string name="create_note">నోట్ సృష్టించండి</string>
+    <string name="edit_note">నోట్ సవరించండి</string>
+    <string name="delete_note">నోట్ తొలగించండి</string>
+    <string name="note_title">నోట్ శీర్షిక</string>
+    <string name="note_content">మీ అధ్యయన నోట్స్ ఇక్కడ వ్రాయండి…</string>
+    <string name="no_notes">ఇంకా అధ్యయన నోట్స్ లేవు</string>
+    <string name="saved_pages">సేవ్ చేసిన పేజీలు</string>
+    <string name="no_saved_pages">ఆఫ్‌లైన్ పఠనం కోసం సేవ్ చేసిన పేజీలు లేవు</string>
+    <string name="reading_mode">రీడింగ్ మోడ్</string>
+    <string name="subjects">విషయాలు</string>
+    <string name="exam_prep">పరీక్షా తయారీ</string>
+    <string name="study_timer">అధ్యయన ఫోకస్ టైమర్</string>
+    <string name="ncert_resources">NCERT &amp; DIKSHA వనరులు</string>
+
+    <!-- Farmer Mode -->
+    <string name="farmer_mode">రైతు మోడ్</string>
+    <string name="farmer_mode_desc">వాతావరణం, మండి ధరలు, పంట సమాచారం మరియు రైతు పథకాలు</string>
+    <string name="weather">వాతావరణం</string>
+    <string name="weather_forecast">7-రోజుల వాతావరణ అంచనా</string>
+    <string name="humidity">తేమ</string>
+    <string name="wind_speed">గాలి వేగం</string>
+    <string name="mandi_prices">మండి ధరలు</string>
+    <string name="crop_info">పంట సమాచారం</string>
+    <string name="select_state">రాష్ట్రాన్ని ఎంచుకోండి</string>
+    <string name="select_district">జిల్లాను ఎంచుకోండి</string>
+    <string name="schemes">ప్రభుత్వ పథకాలు</string>
+    <string name="msp_rates">కనీస మద్దతు ధర (MSP)</string>
+    <string name="soil_health">మట్టి ఆరోగ్య కార్డు</string>
+    <string name="kisan_helpline">కిసాన్ కాల్ సెంటర్ (1800-180-1551)</string>
+    <string name="last_updated">చివరిగా నవీకరించబడింది: %1$s</string>
+
+    <!-- Languages -->
+    <string name="choose_language">భాషను ఎంచుకోండి</string>
+    <string name="select_language_desc">భారత్ బ్రౌజర్ కోసం మీకు ఇష్టమైన ప్రదర్శన భాషను ఎంచుకోండి</string>
+    <string name="apply">వర్తింపజేయండి</string>
+    <string name="language_changed">భాష నవీకరించబడింది</string>
+    <string name="app_language">యాప్ భాష</string>
+    <string name="system_default_language">సిస్టమ్ భాషను అనుసరించండి</string>
+
+    <!-- Onboarding -->
+    <string name="welcome">భారత్ బ్రౌజర్‌కు స్వాగతం</string>
+    <string name="welcome_subtitle">వేగవంతమైనది, ప్రైవేట్ మరియు మీ స్వంత భాషలో భారతదేశం కోసం నిర్మించబడింది.</string>
+    <string name="skip">దాటవేయి</string>
+    <string name="next">తదుపరి</string>
+    <string name="get_started">ప్రారంభించండి</string>
+    <string name="feature_1_title">మీ భాషలో బ్రౌజ్ చేయండి</string>
+    <string name="feature_1_desc">తెలుగు, హిందీ, బెంగాలీ, మరాఠీ, తమిళం మరియు ఇతర భారతీయ భాషలకు సులభమైన మద్దతు.</string>
+    <string name="feature_2_title">ప్రభుత్వ సేవల హబ్</string>
+    <string name="feature_2_desc">DigiLocker, Aadhaar, IRCTC, UPI మరియు పౌర పోర్టల్స్‌కు ఒకే ట్యాప్ ధృవీకరించబడిన ప్రాప్యత.</string>
+    <string name="feature_3_title">అంతర్నిర్మిత యాడ్ &amp; ట్రాకర్ రక్షణ</string>
+    <string name="feature_3_desc">ఆన్-డివైస్ యాడ్ బ్లాకింగ్ మరియు కఠినమైన గోప్యతా నియంత్రణలతో డేటాను ఆదా చేసి వేగంగా బ్రౌజ్ చేయండి.</string>
+    <string name="feature_4_title">విద్యార్థి &amp; రైతు మోడ్‌లు</string>
+    <string name="feature_4_desc">అధ్యయన నోట్స్, పరీక్షా తయారీ, మండి ధరలు, వాతావరణం మరియు రైతు పథకాల కోసం ప్రత్యేక సాధనాలు.</string>
+
+    <!-- Common -->
+    <string name="ok">సరే</string>
+    <string name="cancel">రద్దు చేయండి</string>
+    <string name="delete">తొలగించండి</string>
+    <string name="save">సేవ్ చేయండి</string>
+    <string name="edit">సవరించండి</string>
+    <string name="close">మూసివేయండి</string>
+    <string name="back">వెనుకకు</string>
+    <string name="done">పూర్తయింది</string>
+    <string name="confirm">నిర్ధారించండి</string>
+    <string name="error">ఏదో తప్పు జరిగింది</string>
+    <string name="no_internet">ఇంటర్నెట్ కనెక్షన్ లేదు</string>
+    <string name="no_internet_desc">మీ మొబైల్ డేటా లేదా Wi-Fi కనెక్షన్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</string>
+    <string name="empty">ఇక్కడ చూపించడానికి ఏమీ లేదు</string>
+    <string name="search">వెతకండి</string>
+    <string name="clear">క్లియర్ చేయండి</string>
+    <string name="yes">అవును</string>
+    <string name="no">కాదు</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_navy">#FF0A1628</color>
+    <color name="saffron">#FFFF6B00</color>
+    <color name="indian_green">#FF138808</color>
+    <color name="gold">#FFD4A843</color>
+    <color name="ashoka_blue">#FF000080</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_bg">#FFF5F5F5</color>
+    <color name="dark_bg">#FF0D1117</color>
+    <color name="surface_dark">#FF1A1A2E</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+</resources>

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & Navigation -->
+    <string name="app_name">பாரத் உலாவி</string>
+    <string name="tagline">நம் மொழி, நம் இணையம்</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_tabs">தாவல்கள்</string>
+    <string name="nav_bookmarks">புத்தகக்குறிகள்</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_downloads">பதிவிறக்கங்கள்</string>
+    <string name="nav_gov_hub">அரசு மையம்</string>
+    <string name="nav_student">மாணவர்</string>
+    <string name="nav_farmer">விவசாயி</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+    <string name="nav_back">பின்செல்</string>
+    <string name="nav_forward">முன்செல்</string>
+    <string name="nav_refresh">புதுப்பி</string>
+    <string name="nav_menu">பட்டியல்</string>
+
+    <!-- Home -->
+    <string name="search_hint">தேடவும் அல்லது இணைய முகவரியை உள்ளிடவும்</string>
+    <string name="voice_search">குரல் தேடல்</string>
+    <string name="voice_search_prompt">தேட இப்போது பேசவும்</string>
+    <string name="quick_shortcuts">விரைவு குறுக்குவழிகள்</string>
+    <string name="recent">சமீபத்தியவை</string>
+    <string name="recent_sites">சமீபத்திய தளங்கள்</string>
+    <string name="greeting">வணக்கம்! இணையத்தை உலாவத் தயார்</string>
+    <string name="greeting_morning">காலை வணக்கம்</string>
+    <string name="greeting_afternoon">மதிய வணக்கம்</string>
+    <string name="greeting_evening">மாலை வணக்கம்</string>
+    <string name="add_shortcut">குறுக்குவழி சேர்</string>
+    <string name="data_saved_banner">தரவு சேமிப்பான் இயக்கத்தில் — மொபைல் தரவு சேமிக்கப்படுகிறது</string>
+
+    <!-- Browser -->
+    <string name="loading">ஏற்றப்படுகிறது…</string>
+    <string name="page_loading">பக்கம் ஏற்றப்படுகிறது…</string>
+    <string name="ssl_secure">இணைப்பு பாதுகாப்பானது</string>
+    <string name="ssl_insecure">இணைப்பு பாதுகாப்பற்றது</string>
+    <string name="ssl_warning_title">இணைப்பு தனிப்பட்டதல்ல</string>
+    <string name="ssl_warning_message">இந்தத் தளத்தின் பாதுகாப்புச் சான்றிதழைச் சரிபார்க்க முடியவில்லை. தாக்குபவர்கள் உங்கள் தகவல்களைத் திருட முயற்சிக்கலாம்.</string>
+    <string name="ssl_go_back">பின்செல்</string>
+    <string name="ssl_proceed_unsafe">இருந்தாலும் தொடரவும் (பாதுகாப்பற்றது)</string>
+    <string name="desktop_mode">டெஸ்க்டாப் தளம்</string>
+    <string name="mobile_mode">மொபைல் தளம்</string>
+    <string name="find_in_page">பக்கத்தில் தேடு</string>
+    <string name="find_hint">இந்தப் பக்கத்தில் தேடு…</string>
+    <string name="find_no_matches">பொருத்தங்கள் எதுவும் இல்லை</string>
+    <string name="new_tab">புதிய தாவல்</string>
+    <string name="incognito_tab">புதிய மறைநிலைத் தாவல்</string>
+    <string name="share">பகிர்</string>
+    <string name="copy_url">இணைப்பை நகலெடு</string>
+    <string name="url_copied">இணைப்பு கிளிப்போர்டில் நகலெடுக்கப்பட்டது</string>
+    <string name="open_in_external">வெளிப்புற செயலியில் திற</string>
+    <string name="reload_page">மீண்டும் ஏற்று</string>
+    <string name="stop_loading">நிறுத்து</string>
+    <string name="enter_url_or_search">URL அல்லது தேடல் சொல்லை உள்ளிடவும்</string>
+    <string name="site_permissions">தள அனுமதிகள்</string>
+
+    <!-- Tabs -->
+    <string name="tab_count">%1$d திறந்த தாவல்கள்</string>
+    <string name="tabs_title">திறந்த தாவல்கள்</string>
+    <string name="close_tab">தாவலை மூடு</string>
+    <string name="close_all">அனைத்தையும் மூடு</string>
+    <string name="close_all_confirm">திறந்திருக்கும் அனைத்துத் தாவல்களையும் மூடவா?</string>
+    <string name="incognito">மறைநிலை</string>
+    <string name="incognito_description">மறைநிலைத் தாவல்களில் நீங்கள் பார்க்கும் பக்கங்களை மூடிய பிறகு உங்கள் உலாவல் வரலாறு, குக்கீகள் அல்லது தேடல் வரலாற்றில் சேமிக்கப்படாது.</string>
+    <string name="normal_tabs">சாதாரணம்</string>
+    <string name="incognito_tabs">மறைநிலை</string>
+    <string name="no_tabs">திறந்த தாவல்கள் இல்லை</string>
+    <string name="switch_to_tab">தாவலுக்கு மாறு</string>
+    <string name="tab_closed">தாவல் மூடப்பட்டது</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks">புத்தகக்குறிகள்</string>
+    <string name="add_bookmark">புத்தகக்குறி சேர்</string>
+    <string name="edit_bookmark">புத்தகக்குறியைத் திருத்து</string>
+    <string name="delete_bookmark">புத்தகக்குறியை நீக்கு</string>
+    <string name="no_bookmarks">இன்னும் புத்தகக்குறிகள் இல்லை</string>
+    <string name="no_bookmarks_desc">ஒரே தட்டலில் விரைவாக அணுக உங்களுக்குப் பிடித்த இணையதளங்களை இங்கே சேமிக்கவும்.</string>
+    <string name="bookmark_added">புத்தகக்குறி சேமிக்கப்பட்டது</string>
+    <string name="bookmark_updated">புத்தகக்குறி புதுப்பிக்கப்பட்டது</string>
+    <string name="bookmark_deleted">புத்தகக்குறி நீக்கப்பட்டது</string>
+    <string name="folder">கோப்புறை</string>
+    <string name="all_bookmarks">அனைத்துப் புத்தகக்குறிகள்</string>
+    <string name="bookmark_title">தலைப்பு</string>
+    <string name="bookmark_url">URL</string>
+    <string name="new_folder">புதிய கோப்புறை</string>
+
+    <!-- History -->
+    <string name="browsing_history">உலாவல் வரலாறு</string>
+    <string name="clear_history">வரலாற்றை அழி</string>
+    <string name="clear_all">அனைத்தையும் அழி</string>
+    <string name="no_history">உலாவல் வரலாறு இல்லை</string>
+    <string name="no_history_desc">மறைநிலை பயன்முறையில் உலாவாவிட்டால் நீங்கள் பார்வையிடும் தளங்கள் இங்கே தோன்றும்.</string>
+    <string name="today">இன்று</string>
+    <string name="yesterday">நேற்று</string>
+    <string name="this_week">இந்த வாரம்</string>
+    <string name="older">பழையவை</string>
+    <string name="delete_confirm">இந்த உருப்படியை நிச்சயமாக நீக்க விரும்புகிறீர்களா?</string>
+    <string name="history_cleared">உலாவல் வரலாறு அழிக்கப்பட்டது</string>
+    <string name="search_history">வரலாற்றில் தேடு</string>
+
+    <!-- Downloads -->
+    <string name="downloads">பதிவிறக்கங்கள்</string>
+    <string name="no_downloads">இன்னும் பதிவிறக்கங்கள் இல்லை</string>
+    <string name="no_downloads_desc">நீங்கள் பதிவிறக்கும் கோப்புகள், ஆவணங்கள் மற்றும் ஊடகங்கள் இங்கே தோன்றும்.</string>
+    <string name="download_started">பதிவிறக்கம் தொடங்கியது</string>
+    <string name="download_in_progress">பதிவிறக்கப்படுகிறது…</string>
+    <string name="download_complete">பதிவிறக்கம் முடிந்தது</string>
+    <string name="download_failed">பதிவிறக்கம் தோல்வியடைந்தது</string>
+    <string name="download_paused">பதிவிறக்கம் இடைநிறுத்தப்பட்டது</string>
+    <string name="retry">மீண்டும் முயற்சி</string>
+    <string name="open_file">கோப்பைத் திற</string>
+    <string name="share_file">கோப்பைப் பகிர்</string>
+    <string name="delete_download">பதிவிறக்கத்தை நீக்கு</string>
+    <string name="cancel_download">பதிவிறக்கத்தை ரத்துசெய்</string>
+    <string name="file_not_found">கோப்பு சாதனத்தில் இல்லை</string>
+
+    <!-- Settings -->
+    <string name="settings">அமைப்புகள்</string>
+    <string name="general">பொது</string>
+    <string name="privacy_security">தனியுரிமை மற்றும் பாதுகாப்பு</string>
+    <string name="language">மொழி</string>
+    <string name="search_engine">தேடல் பொறி</string>
+    <string name="choose_search_engine">தேடல் பொறியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="theme">தீம்</string>
+    <string name="light">வெளிச்சம் (லைட்)</string>
+    <string name="dark">இருள் (டார்க்)</string>
+    <string name="system">கணினி இயல்புநிலை</string>
+    <string name="clear_data">உலாவல் தரவை அழி</string>
+    <string name="clear_browsing_data">உலாவல் தரவை அழி</string>
+    <string name="clear_cookies">குக்கீகளை அழி</string>
+    <string name="clear_cache">தற்காலிக சேமிப்பை அழி</string>
+    <string name="clear_form_data">படிவத் தரவை அழி</string>
+    <string name="data_cleared">தேர்ந்தெடுக்கப்பட்ட உலாவல் தரவு அழிக்கப்பட்டது</string>
+    <string name="font_size">எழுத்துரு அளவு</string>
+    <string name="font_size_preview">உங்கள் தாய்மொழியில் வேகமான மற்றும் பாதுகாப்பான இணையத்தை அனுபவியுங்கள்.</string>
+    <string name="data_saver">தரவு சேமிப்பான்</string>
+    <string name="data_saver_desc">மொபைல் தரவைச் சேமிக்க கிடைக்கும்போது தற்காலிக சேமிப்பு பக்கங்களைப் பயன்படுத்தவும்</string>
+    <string name="javascript_enabled">JavaScript ஐ இயக்கு</string>
+    <string name="block_third_party_cookies">மூன்றாம் தரப்பு குக்கீகளைத் தடு</string>
+    <string name="safe_browsing">பாதுகாப்பான உலாவல் பாதுகாப்பு</string>
+    <string name="homepage">முகப்புப் பக்கம்</string>
+    <string name="about">பாரத் உலாவி பற்றி</string>
+    <string name="version">பதிப்பு %1$s</string>
+    <string name="privacy_policy">தனியுரிமைக் கொள்கை</string>
+    <string name="open_source_licenses">திறந்த மூல உரிமங்கள்</string>
+
+    <!-- Ad Block -->
+    <string name="ad_block">விளம்பரத் தடுப்பான்</string>
+    <string name="ads_blocked">விளம்பரங்கள் தடுக்கப்பட்டன</string>
+    <string name="ads_blocked_count">%1$d விளம்பரங்கள் &amp; டிராக்கர்கள் தடுக்கப்பட்டன</string>
+    <string name="enable_ad_block">விளம்பரத் தடுப்பானை இயக்கு</string>
+    <string name="ad_block_desc">தொந்தரவு தரும் விளம்பரங்கள், பாப்-அப்கள் மற்றும் டிராக்கர்களைச் சாதனத்திலேயே தடுக்கவும்</string>
+    <string name="exceptions">விதிவிலக்குகள்</string>
+    <string name="add_exception">விதிவிலக்கு சேர்</string>
+    <string name="remove_exception">விதிவிலக்கை நீக்கு</string>
+    <string name="no_exceptions">விதிவிலக்குத் தளங்கள் எதுவும் சேர்க்கப்படவில்லை</string>
+    <string name="enter_domain_hint">டொமைனை உள்ளிடவும் (எ.கா. example.com)</string>
+    <string name="ad_block_info">உள்ளமைக்கப்பட்ட தடுப்புப் பட்டியலைப் பயன்படுத்தி அறியப்பட்ட விளம்பரம் மற்றும் டிராக்கர் டொமைன்களை பாரத் உலாவி சாதனத்திலேயே வடிகட்டுகிறது. எந்த உலாவல் தரவும் உங்கள் சாதனத்தை விட்டு வெளியேறாது.</string>
+
+    <!-- Government Hub -->
+    <string name="government_hub">அரசு மையம்</string>
+    <string name="government_hub_desc">அதிகாரப்பூர்வ இந்தியப் பொதுச் சேவைகளுக்கான சரிபார்க்கப்பட்ட இணைப்புகள்</string>
+    <string name="identity">அடையாளம் &amp; ஆவணங்கள்</string>
+    <string name="travel">பயணம் &amp; ரயில்வே</string>
+    <string name="finance">நிதி &amp; வரி</string>
+    <string name="education">கல்வி &amp; திறன்கள்</string>
+    <string name="welfare">நலத்திட்டங்கள் &amp; குடிமக்கள் சேவை</string>
+    <string name="health">சுகாதாரம் &amp; ஆயுஷ்மான்</string>
+    <string name="agriculture">வேளாண்மை &amp; கிராமப்புறம்</string>
+    <string name="verified_gov_badge">அதிகாரப்பூர்வ .gov.in தளம்</string>
+    <string name="open_portal">தளத்தைத் திற</string>
+    <string name="search_services">அரசு சேவைகளைத் தேடு…</string>
+    <string name="disclaimer">பொறுப்புத்துறப்பு</string>
+    <string name="disclaimer_text">பாரத் உலாவி ஒரு சுயாதீன உலாவியாகும்; இது எந்த அரசு நிறுவனத்துடனும் தொடர்புடையதல்ல. இணைப்புகள் அதிகாரப்பூர்வ பொதுத் தளங்களை நேரடியாக உங்கள் உலாவியில் திறக்கும்.</string>
+
+    <!-- Student Mode -->
+    <string name="student_mode">மாணவர் பயன்முறை</string>
+    <string name="student_mode_desc">கவனச்சிதறல் இல்லாத வாசிப்பு, குறிப்புகள் மற்றும் தேர்வுத் தளங்கள்</string>
+    <string name="notes">குறிப்புகள்</string>
+    <string name="create_note">குறிப்பு உருவாக்கு</string>
+    <string name="edit_note">குறிப்பைத் திருத்து</string>
+    <string name="delete_note">குறிப்பை நீக்கு</string>
+    <string name="note_title">குறிப்புத் தலைப்பு</string>
+    <string name="note_content">உங்கள் படிப்புக் குறிப்புகளை இங்கே எழுதவும்…</string>
+    <string name="no_notes">இன்னும் படிப்புக் குறிப்புகள் இல்லை</string>
+    <string name="saved_pages">சேமிக்கப்பட்ட பக்கங்கள்</string>
+    <string name="no_saved_pages">ஆஃப்லைனில் படிக்க சேமிக்கப்பட்ட பக்கங்கள் இல்லை</string>
+    <string name="reading_mode">வாசிப்புப் பயன்முறை</string>
+    <string name="subjects">பாடங்கள்</string>
+    <string name="exam_prep">தேர்வுத் தயாரிப்பு</string>
+    <string name="study_timer">படிப்பு கவன நேரக்காட்டி</string>
+    <string name="ncert_resources">NCERT &amp; DIKSHA வளங்கள்</string>
+
+    <!-- Farmer Mode -->
+    <string name="farmer_mode">விவசாயி பயன்முறை</string>
+    <string name="farmer_mode_desc">வானிலை, மண்டி விலைகள், பயிர் தகவல் மற்றும் விவசாயி திட்டங்கள்</string>
+    <string name="weather">வானிலை</string>
+    <string name="weather_forecast">7-நாள் வானிலை முன்னறிவிப்பு</string>
+    <string name="humidity">ஈரப்பதம்</string>
+    <string name="wind_speed">காற்றின் வேகம்</string>
+    <string name="mandi_prices">மண்டி விலைகள்</string>
+    <string name="crop_info">பயிர் தகவல்</string>
+    <string name="select_state">மாநிலத்தைத் தேர்ந்தெடு</string>
+    <string name="select_district">மாவட்டத்தைத் தேர்ந்தெடு</string>
+    <string name="schemes">அரசுத் திட்டங்கள்</string>
+    <string name="msp_rates">குறைந்தபட்ச ஆதரவு விலை (MSP)</string>
+    <string name="soil_health">மண் வள அட்டை</string>
+    <string name="kisan_helpline">கிசான் அழைப்பு மையம் (1800-180-1551)</string>
+    <string name="last_updated">கடைசியாகப் புதுப்பிக்கப்பட்டது: %1$s</string>
+
+    <!-- Languages -->
+    <string name="choose_language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="select_language_desc">பாரத் உலாவிக்கு உங்களுக்கு விருப்பமான காட்சி மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="apply">பயன்படுத்து</string>
+    <string name="language_changed">மொழி புதுப்பிக்கப்பட்டது</string>
+    <string name="app_language">செயலி மொழி</string>
+    <string name="system_default_language">கணினி மொழியைப் பின்பற்று</string>
+
+    <!-- Onboarding -->
+    <string name="welcome">பாரத் உலாவிக்கு வரவேற்கிறோம்</string>
+    <string name="welcome_subtitle">வேகமானது, தனிப்பட்டது மற்றும் உங்கள் சொந்த மொழியில் இந்தியாவிற்காக உருவாக்கப்பட்டது.</string>
+    <string name="skip">தவிர்</string>
+    <string name="next">அடுத்து</string>
+    <string name="get_started">தொடங்குங்கள்</string>
+    <string name="feature_1_title">உங்கள் மொழியில் உலாவுங்கள்</string>
+    <string name="feature_1_desc">தமிழ், இந்தி, வங்காளம், மராத்தி, தெலுங்கு மற்றும் பிற இந்திய மொழிகளுக்கான எளிய ஆதரவு.</string>
+    <string name="feature_2_title">அரசு சேவைகள் மையம்</string>
+    <string name="feature_2_desc">DigiLocker, Aadhaar, IRCTC, UPI மற்றும் குடிமக்கள் தளங்களுக்கு ஒரே தட்டல் சரிபார்க்கப்பட்ட அணுகல்.</string>
+    <string name="feature_3_title">உள்ளமைக்கப்பட்ட விளம்பரம் &amp; டிராக்கர் பாதுகாப்பு</string>
+    <string name="feature_3_desc">சாதனத்திலேயே விளம்பரத் தடுப்பு மற்றும் கடுமையான தனியுரிமை கட்டுப்பாடுகளுடன் தரவைச் சேமித்து வேகமாக உலாவுங்கள்.</string>
+    <string name="feature_4_title">மாணவர் &amp; விவசாயி பயன்முறைகள்</string>
+    <string name="feature_4_desc">படிப்புக் குறிப்புகள், தேர்வுத் தயாரிப்பு, மண்டி விலைகள், வானிலை மற்றும் விவசாயி திட்டங்களுக்கான சிறப்புக் கருவிகள்.</string>
+
+    <!-- Common -->
+    <string name="ok">சரி</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="delete">நீக்கு</string>
+    <string name="save">சேமி</string>
+    <string name="edit">திருத்து</string>
+    <string name="close">மூடு</string>
+    <string name="back">பின்செல்</string>
+    <string name="done">முடிந்தது</string>
+    <string name="confirm">உறுதிப்படுத்து</string>
+    <string name="error">ஏதோ தவறு நேர்ந்தது</string>
+    <string name="no_internet">இணைய இணைப்பு இல்லை</string>
+    <string name="no_internet_desc">உங்கள் மொபைல் தரவு அல்லது வைஃபை இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="empty">இங்கே காட்ட எதுவுமில்லை</string>
+    <string name="search">தேடு</string>
+    <string name="clear">அழி</string>
+    <string name="yes">ஆம்</string>
+    <string name="no">இல்லை</string>
+</resources>

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & Navigation -->
+    <string name="app_name">भारत ब्राउज़र</string>
+    <string name="tagline">अपनी भाषा, अपना इंटरनेट</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_tabs">टैब</string>
+    <string name="nav_bookmarks">बुकमार्क</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_downloads">डाउनलोड</string>
+    <string name="nav_gov_hub">सरकारी हब</string>
+    <string name="nav_student">छात्र</string>
+    <string name="nav_farmer">किसान</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="nav_back">पीछे</string>
+    <string name="nav_forward">आगे</string>
+    <string name="nav_refresh">रीफ़्रेश</string>
+    <string name="nav_menu">मेनू</string>
+
+    <!-- Home -->
+    <string name="search_hint">खोजें या वेब पता दर्ज करें</string>
+    <string name="voice_search">वॉइस खोज</string>
+    <string name="voice_search_prompt">खोजने के लिए अभी बोलें</string>
+    <string name="quick_shortcuts">त्वरित शॉर्टकट</string>
+    <string name="recent">हालिया</string>
+    <string name="recent_sites">हाल की वेबसाइटें</string>
+    <string name="greeting">नमस्ते! एक्सप्लोर करने के लिए तैयार</string>
+    <string name="greeting_morning">सुप्रभात</string>
+    <string name="greeting_afternoon">शुभ अपराह्न</string>
+    <string name="greeting_evening">शुभ संध्या</string>
+    <string name="add_shortcut">शॉर्टकट जोड़ें</string>
+    <string name="data_saved_banner">डेटा सेवर चालू है — मोबाइल डेटा की बचत हो रही है</string>
+
+    <!-- Browser -->
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="page_loading">पृष्ठ लोड हो रहा है…</string>
+    <string name="ssl_secure">कनेक्शन सुरक्षित है</string>
+    <string name="ssl_insecure">कनेक्शन सुरक्षित नहीं है</string>
+    <string name="ssl_warning_title">कनेक्शन निजी नहीं है</string>
+    <string name="ssl_warning_message">इस साइट के सुरक्षा प्रमाणपत्र की पुष्टि नहीं हो सकी। हमलावर आपकी जानकारी चुराने का प्रयास कर सकते हैं।</string>
+    <string name="ssl_go_back">वापस जाएं</string>
+    <string name="ssl_proceed_unsafe">फिर भी आगे बढ़ें (असुरक्षित)</string>
+    <string name="desktop_mode">डेस्कटॉप साइट</string>
+    <string name="mobile_mode">मोबाइल साइट</string>
+    <string name="find_in_page">पृष्ठ में खोजें</string>
+    <string name="find_hint">इस पृष्ठ पर खोजें…</string>
+    <string name="find_no_matches">कोई परिणाम नहीं मिला</string>
+    <string name="new_tab">नया टैब</string>
+    <string name="incognito_tab">नया गुप्त टैब</string>
+    <string name="share">साझा करें</string>
+    <string name="copy_url">लिंक कॉपी करें</string>
+    <string name="url_copied">लिंक क्लिपबोर्ड पर कॉपी हो गया</string>
+    <string name="open_in_external">बाहरी ऐप में खोलें</string>
+    <string name="reload_page">पुनः लोड करें</string>
+    <string name="stop_loading">रोकें</string>
+    <string name="enter_url_or_search">URL या खोज शब्द लिखें</string>
+    <string name="site_permissions">साइट अनुमतियाँ</string>
+
+    <!-- Tabs -->
+    <string name="tab_count">%1$d खुले टैब</string>
+    <string name="tabs_title">खुले टैब</string>
+    <string name="close_tab">टैब बंद करें</string>
+    <string name="close_all">सभी बंद करें</string>
+    <string name="close_all_confirm">क्या सभी खुले टैब बंद करें?</string>
+    <string name="incognito">गुप्त मोड</string>
+    <string name="incognito_description">गुप्त टैब में देखे गए पृष्ठ बंद करने के बाद आपके ब्राउज़िंग इतिहास, कुकीज़ या खोज इतिहास में सहेजे नहीं जाएंगे।</string>
+    <string name="normal_tabs">सामान्य</string>
+    <string name="incognito_tabs">गुप्त</string>
+    <string name="no_tabs">कोई खुला टैब नहीं</string>
+    <string name="switch_to_tab">टैब पर जाएं</string>
+    <string name="tab_closed">टैब बंद हो गया</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks">बुकमार्क</string>
+    <string name="add_bookmark">बुकमार्क जोड़ें</string>
+    <string name="edit_bookmark">बुकमार्क संपादित करें</string>
+    <string name="delete_bookmark">बुकमार्क हटाएं</string>
+    <string name="no_bookmarks">अभी कोई बुकमार्क नहीं</string>
+    <string name="no_bookmarks_desc">एक टैप में त्वरित पहुँच के लिए अपनी पसंदीदा वेबसाइटें यहाँ सहेजें।</string>
+    <string name="bookmark_added">बुकमार्क सहेजा गया</string>
+    <string name="bookmark_updated">बुकमार्क अपडेट किया गया</string>
+    <string name="bookmark_deleted">बुकमार्क हटाया गया</string>
+    <string name="folder">फ़ोल्डर</string>
+    <string name="all_bookmarks">सभी बुकमार्क</string>
+    <string name="bookmark_title">शीर्षक</string>
+    <string name="bookmark_url">URL</string>
+    <string name="new_folder">नया फ़ोल्डर</string>
+
+    <!-- History -->
+    <string name="browsing_history">ब्राउज़िंग इतिहास</string>
+    <string name="clear_history">इतिहास साफ़ करें</string>
+    <string name="clear_all">सभी साफ़ करें</string>
+    <string name="no_history">कोई ब्राउज़िंग इतिहास नहीं</string>
+    <string name="no_history_desc">जब तक आप गुप्त मोड में ब्राउज़ नहीं करते, आपके द्वारा देखी गई वेबसाइटें यहाँ दिखाई देंगी।</string>
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+    <string name="this_week">इस सप्ताह</string>
+    <string name="older">पुराना</string>
+    <string name="delete_confirm">क्या आप वाकई इस आइटम को हटाना चाहते हैं?</string>
+    <string name="history_cleared">ब्राउज़िंग इतिहास साफ़ कर दिया गया</string>
+    <string name="search_history">इतिहास में खोजें</string>
+
+    <!-- Downloads -->
+    <string name="downloads">डाउनलोड</string>
+    <string name="no_downloads">अभी कोई डाउनलोड नहीं</string>
+    <string name="no_downloads_desc">आपके द्वारा डाउनलोड की गई फ़ाइलें, दस्तावेज़ और मीडिया यहाँ दिखाई देंगे।</string>
+    <string name="download_started">डाउनलोड शुरू हुआ</string>
+    <string name="download_in_progress">डाउनलोड हो रहा है…</string>
+    <string name="download_complete">डाउनलोड पूर्ण</string>
+    <string name="download_failed">डाउनलोड विफल</string>
+    <string name="download_paused">डाउनलोड रोका गया</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="open_file">फ़ाइल खोलें</string>
+    <string name="share_file">फ़ाइल साझा करें</string>
+    <string name="delete_download">डाउनलोड हटाएं</string>
+    <string name="cancel_download">डाउनलोड रद्द करें</string>
+    <string name="file_not_found">फ़ाइल अब डिवाइस पर मौजूद नहीं है</string>
+
+    <!-- Settings -->
+    <string name="settings">सेटिंग्स</string>
+    <string name="general">सामान्य</string>
+    <string name="privacy_security">गोपनीयता और सुरक्षा</string>
+    <string name="language">भाषा</string>
+    <string name="search_engine">खोज इंजन</string>
+    <string name="choose_search_engine">खोज इंजन चुनें</string>
+    <string name="theme">थीम</string>
+    <string name="light">हल्का (लाइट)</string>
+    <string name="dark">गहरा (डार्क)</string>
+    <string name="system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="clear_data">ब्राउज़िंग डेटा साफ़ करें</string>
+    <string name="clear_browsing_data">ब्राउज़िंग डेटा साफ़ करें</string>
+    <string name="clear_cookies">कुकीज़ साफ़ करें</string>
+    <string name="clear_cache">कैश साफ़ करें</string>
+    <string name="clear_form_data">फ़ॉर्म डेटा साफ़ करें</string>
+    <string name="data_cleared">चयनित ब्राउज़िंग डेटा साफ़ हो गया</string>
+    <string name="font_size">फ़ॉन्ट आकार</string>
+    <string name="font_size_preview">अपनी भाषा में सुरक्षित और तेज़ इंटरनेट का अनुभव करें।</string>
+    <string name="data_saver">डेटा सेवर</string>
+    <string name="data_saver_desc">मोबाइल डेटा बचाने के लिए उपलब्ध होने पर कैश्ड पृष्ठों का उपयोग करें</string>
+    <string name="javascript_enabled">JavaScript सक्षम करें</string>
+    <string name="block_third_party_cookies">तृतीय-पक्ष कुकीज़ ब्लॉक करें</string>
+    <string name="safe_browsing">सुरक्षित ब्राउज़िंग सुरक्षा</string>
+    <string name="homepage">होमपेज</string>
+    <string name="about">भारत ब्राउज़र के बारे में</string>
+    <string name="version">संस्करण %1$s</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="open_source_licenses">ओपन सोर्स लाइसेंस</string>
+
+    <!-- Ad Block -->
+    <string name="ad_block">विज्ञापन अवरोधक</string>
+    <string name="ads_blocked">विज्ञापन रोके गए</string>
+    <string name="ads_blocked_count">%1$d विज्ञापन और ट्रैकर रोके गए</string>
+    <string name="enable_ad_block">विज्ञापन अवरोधक सक्षम करें</string>
+    <string name="ad_block_desc">डिवाइस पर ही दखलंदाज़ी करने वाले विज्ञापन, पॉप-अप और ट्रैकर रोकें</string>
+    <string name="exceptions">अपवाद</string>
+    <string name="add_exception">अपवाद जोड़ें</string>
+    <string name="remove_exception">अपवाद हटाएं</string>
+    <string name="no_exceptions">कोई अपवाद साइट नहीं जोड़ी गई</string>
+    <string name="enter_domain_hint">डोमेन दर्ज करें (जैसे example.com)</string>
+    <string name="ad_block_info">भारत ब्राउज़र अंतर्निहित ब्लॉकलिस्ट का उपयोग करके डिवाइस पर ही ज्ञात विज्ञापन और ट्रैकर डोमेन को फ़िल्टर करता है। कोई भी ब्राउज़िंग डेटा आपके डिवाइस से बाहर नहीं जाता।</string>
+
+    <!-- Government Hub -->
+    <string name="government_hub">सरकारी हब</string>
+    <string name="government_hub_desc">आधिकारिक भारतीय सार्वजनिक सेवाओं के सत्यापित लिंक</string>
+    <string name="identity">पहचान और दस्तावेज़</string>
+    <string name="travel">यात्रा और रेलवे</string>
+    <string name="finance">वित्त और कर</string>
+    <string name="education">शिक्षा और कौशल</string>
+    <string name="welfare">कल्याण और नागरिक सेवाएं</string>
+    <string name="health">स्वास्थ्य और आयुष्मान</string>
+    <string name="agriculture">कृषि और ग्रामीण</string>
+    <string name="verified_gov_badge">आधिकारिक .gov.in पोर्टल</string>
+    <string name="open_portal">पोर्टल खोलें</string>
+    <string name="search_services">सरकारी सेवाएं खोजें…</string>
+    <string name="disclaimer">अस्वीकरण</string>
+    <string name="disclaimer_text">भारत ब्राउज़र एक स्वतंत्र ब्राउज़र है और किसी भी सरकारी संस्था से संबद्ध नहीं है। लिंक सीधे आपके ब्राउज़र में आधिकारिक सार्वजनिक पोर्टल खोलते हैं।</string>
+
+    <!-- Student Mode -->
+    <string name="student_mode">छात्र मोड</string>
+    <string name="student_mode_desc">बिना व्यवधान पढ़ाई, नोट्स और परीक्षा पोर्टल</string>
+    <string name="notes">नोट्स</string>
+    <string name="create_note">नोट बनाएं</string>
+    <string name="edit_note">नोट संपादित करें</string>
+    <string name="delete_note">नोट हटाएं</string>
+    <string name="note_title">नोट का शीर्षक</string>
+    <string name="note_content">अपने अध्ययन नोट्स यहाँ लिखें…</string>
+    <string name="no_notes">अभी कोई अध्ययन नोट नहीं</string>
+    <string name="saved_pages">सहेजे गए पृष्ठ</string>
+    <string name="no_saved_pages">ऑफ़लाइन पढ़ने के लिए कोई पृष्ठ सहेजा नहीं गया</string>
+    <string name="reading_mode">रीडिंग मोड</string>
+    <string name="subjects">विषय</string>
+    <string name="exam_prep">परीक्षा तैयारी</string>
+    <string name="study_timer">अध्ययन फ़ोकस टाइमर</string>
+    <string name="ncert_resources">NCERT और DIKSHA संसाधन</string>
+
+    <!-- Farmer Mode -->
+    <string name="farmer_mode">किसान मोड</string>
+    <string name="farmer_mode_desc">मौसम, मंडी भाव, फसल जानकारी और किसान योजनाएं</string>
+    <string name="weather">मौसम</string>
+    <string name="weather_forecast">7-दिन का पूर्वानुमान</string>
+    <string name="humidity">नमी</string>
+    <string name="wind_speed">हवा की गति</string>
+    <string name="mandi_prices">मंडी भाव</string>
+    <string name="crop_info">फसल जानकारी</string>
+    <string name="select_state">राज्य चुनें</string>
+    <string name="select_district">जिला चुनें</string>
+    <string name="schemes">सरकारी योजनाएं</string>
+    <string name="msp_rates">न्यूनतम समर्थन मूल्य (MSP)</string>
+    <string name="soil_health">मृदा स्वास्थ्य कार्ड</string>
+    <string name="kisan_helpline">किसान कॉल सेंटर (1800-180-1551)</string>
+    <string name="last_updated">अंतिम अपडेट: %1$s</string>
+
+    <!-- Languages -->
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="select_language_desc">भारत ब्राउज़र के लिए अपनी पसंदीदा प्रदर्शन भाषा चुनें</string>
+    <string name="apply">लागू करें</string>
+    <string name="language_changed">भाषा अपडेट की गई</string>
+    <string name="app_language">ऐप की भाषा</string>
+    <string name="system_default_language">सिस्टम भाषा का अनुसरण करें</string>
+
+    <!-- Onboarding -->
+    <string name="welcome">भारत ब्राउज़र में आपका स्वागत है</string>
+    <string name="welcome_subtitle">तेज़, निजी और भारत के लिए आपकी अपनी भाषा में निर्मित।</string>
+    <string name="skip">छोड़ें</string>
+    <string name="next">अगला</string>
+    <string name="get_started">शुरू करें</string>
+    <string name="feature_1_title">अपनी भाषा में ब्राउज़ करें</string>
+    <string name="feature_1_desc">हिन्दी, बंगाली, मराठी, तमिल, तेलुगु और अन्य भारतीय भाषाओं का सहज समर्थन।</string>
+    <string name="feature_2_title">सरकारी सेवाएं हब</string>
+    <string name="feature_2_desc">डिजिलॉकर, आधार, IRCTC, UPI और नागरिक पोर्टल तक एक-टैप सत्यापित पहुँच।</string>
+    <string name="feature_3_title">अंतर्निहित विज्ञापन और ट्रैकर सुरक्षा</string>
+    <string name="feature_3_desc">ऑन-डिवाइस विज्ञापन अवरोधन और सख्त गोपनीयता नियंत्रण से डेटा बचाएं और तेज़ ब्राउज़ करें।</string>
+    <string name="feature_4_title">छात्र और किसान मोड</string>
+    <string name="feature_4_desc">अध्ययन नोट्स, परीक्षा तैयारी, मंडी भाव, मौसम और किसान योजनाओं के लिए विशेष टूल।</string>
+
+    <!-- Common -->
+    <string name="ok">ठीक है</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="save">सहेजें</string>
+    <string name="edit">संपादित करें</string>
+    <string name="close">बंद करें</string>
+    <string name="back">वापस</string>
+    <string name="done">पूर्ण</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="error">कुछ गलत हो गया</string>
+    <string name="no_internet">इंटरनेट कनेक्शन नहीं है</string>
+    <string name="no_internet_desc">अपना मोबाइल डेटा या वाई-फ़ाई कनेक्शन जांचें और पुनः प्रयास करें।</string>
+    <string name="empty">यहाँ दिखाने के लिए कुछ नहीं है</string>
+    <string name="search">खोजें</string>
+    <string name="clear">साफ़ करें</string>
+    <string name="yes">हाँ</string>
+    <string name="no">नहीं</string>
+</resources>
