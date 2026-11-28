@@ -1,0 +1,109 @@
+name: Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v1.0.0)'
+        required: true
+        default: 'v1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build & Publish Android Release APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools platforms;android-35 build-tools;35.0.0
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.5'
+
+      - name: Run Unit Tests
+        run: |
+          if [ -x "./gradlew" ]; then
+            ./gradlew testDebugUnitTest --stacktrace
+          else
+            gradle testDebugUnitTest --stacktrace
+          fi
+
+      - name: Assemble Debug APK
+        run: |
+          if [ -x "./gradlew" ]; then
+            ./gradlew assembleDebug --stacktrace
+          else
+            gradle assembleDebug --stacktrace
+          fi
+
+      - name: Prepare Release Assets
+        id: assets
+        run: |
+          TAG="${{ github.event.inputs.tag || github.ref_name }}"
+          APK_SOURCE="$(find app/build/outputs/apk/debug -maxdepth 1 -name '*.apk' | head -n 1)"
+          if [ -z "$APK_SOURCE" ]; then
+            echo "No debug APK found!"
+            exit 1
+          fi
+          mkdir -p release-assets
+          APK_NAME="BharatBrowser-${TAG}-debug.apk"
+          cp "$APK_SOURCE" "release-assets/${APK_NAME}"
+          (cd release-assets && sha256sum "${APK_NAME}" > "${APK_NAME}.sha256")
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ steps.assets.outputs.tag }}"
+          APK_NAME="${{ steps.assets.outputs.apk_name }}"
+          NOTES_FILE="$(mktemp)"
+          printf '%s\n' \
+            "## 🦚 Bharat Browser ${TAG}" \
+            "" \
+            "**Apni Bhasha, Apna Internet** — India's Language. India's Internet. One Browser." \
+            "" \
+            "### Highlights" \
+            "- 🇮🇳 Multi-language UI (English, Hindi, Bengali, Marathi, Tamil, Telugu; Bhojpuri & Maithili with Hindi UI fallback)" \
+            "- 🛡️ Hardened WebView engine (scheme filtering, SSL warning prompt, Incognito session isolation)" \
+            "- 🚫 On-device Ad & Tracker Blocker with per-site allowlist exceptions" \
+            "- 🏛️ Government Hub, 📚 Student Mode (local notes), and 🌾 Farmer Mode (states/districts & official portals)" \
+            "- ⚡ Data Saver, Bookmarks, History, Downloads, and Light/Dark/System themes" \
+            "- 🆓 100% Free — no AI, no VPN, no paywalls" \
+            "" \
+            "> **Note:** \`${APK_NAME}\` is a debug-signed APK built by GitHub Actions CI for direct Android installation and testing." \
+            > "$NOTES_FILE"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              "release-assets/${APK_NAME}" \
+              "release-assets/${APK_NAME}.sha256" \
+              --clobber
+          else
+            gh release create "$TAG" \
+              "release-assets/${APK_NAME}" \
+              "release-assets/${APK_NAME}.sha256" \
+              --target "${{ github.sha }}" \
+              --title "Bharat Browser ${TAG}" \
+              --notes-file "$NOTES_FILE"
+          fi
