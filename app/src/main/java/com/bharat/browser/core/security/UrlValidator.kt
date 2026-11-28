@@ -315,6 +315,12 @@ object UrlValidator {
     }
 
     private fun extractNormalizedScheme(input: String): String? {
+        if (HOST_PORT_REGEX.matches(input)) {
+            val hostPart = input.substringBefore(':')
+            if (hostPart.equals("localhost", ignoreCase = true) || hostPart.contains('.')) {
+                return null
+            }
+        }
         val match = SCHEME_PREFIX_REGEX.find(input) ?: return null
         return match.groupValues[1].lowercase(Locale.ROOT)
     }

@@ -14,7 +14,9 @@ class UrlValidatorTest {
         assertTrue(UrlValidator.isValidUrl("http://example.com/path?q=1"))
         assertTrue(UrlValidator.isValidUrl("ncert.nic.in"))
         assertTrue(UrlValidator.isValidUrl("localhost:8080"))
+        assertTrue(UrlValidator.isValidUrl("example.com:8443/test"))
         assertTrue(UrlValidator.isValidUrl("192.168.1.1"))
+        assertTrue(UrlValidator.isValidUrl("127.0.0.1:3000"))
         assertTrue(UrlValidator.isValidUrl("about:blank"))
     }
 
