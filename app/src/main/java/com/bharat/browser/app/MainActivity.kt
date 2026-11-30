@@ -83,7 +83,8 @@ class UpdateViewModel @Inject constructor(
         viewModelScope.launch {
             val info = updateChecker.checkForUpdate()
             _updateInfo.value = info
-            if (info.isUpdateAvailable && info.latestVersion != preferencesManager.updateSkippedVersion) {
+            val skipped = preferencesManager.updateSkippedVersion.first()
+            if (info.isUpdateAvailable && info.latestVersion != skipped) {
                 _showDialog.value = true
             }
             // Record check time
@@ -101,8 +102,10 @@ class UpdateViewModel @Inject constructor(
     }
 
     fun skipUpdate() {
-        _updateInfo.value?.let { version ->
-            preferencesManager.setUpdateSkippedVersion(version.latestVersion)
+        viewModelScope.launch {
+            _updateInfo.value?.let { version ->
+                preferencesManager.setUpdateSkippedVersion(version.latestVersion)
+            }
         }
         _showDialog.value = false
     }

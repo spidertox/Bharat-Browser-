@@ -1,21 +1,14 @@
 package com.bharat.browser.core.update
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.filled.Close
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
-import androidx.compose.material3.DismissAction
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -34,7 +27,6 @@ import android.content.Intent
 import android.net.Uri
 import com.bharat.browser.R
 import com.bharat.browser.core.common.Constants
-import com.bharat.browser.core.design.DeepNavy
 import com.bharat.browser.core.design.IndianGreen
 import com.bharat.browser.core.design.Saffron
 
@@ -75,7 +67,9 @@ fun UpdateDialog(
             }
         },
         dismissButton = {
-            DismissAction(onClick = onSkip) {
+            TextButton(
+                onClick = onSkip
+            ) {
                 Text(
                     text = stringResource(id = R.string.update_later),
                     style = MaterialTheme.typography.labelMedium.copy(),
