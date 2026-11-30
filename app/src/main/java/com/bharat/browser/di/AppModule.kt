@@ -11,6 +11,8 @@ import com.bharat.browser.core.database.dao.HistoryDao
 import com.bharat.browser.core.database.dao.NoteDao
 import com.bharat.browser.core.database.dao.TabDao
 import com.bharat.browser.core.datastore.PreferencesManager
+import com.bharat.browser.core.update.UpdateChecker
+import com.squareup.okhttp3.OkHttpClient
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -56,4 +58,15 @@ object AppModule {
     fun providePreferencesManager(@ApplicationContext context: Context): PreferencesManager {
         return PreferencesManager(context)
     }
+
+    @Provides
+    @Singleton
+    fun provideOkHttpClient(): OkHttpClient = OkHttpClient()
+
+    @Provides
+    @Singleton
+    fun provideUpdateChecker(
+        preferencesManager: PreferencesManager,
+        okHttpClient: OkHttpClient
+    ): UpdateChecker = UpdateChecker.getInstance(preferencesManager, okHttpClient)
 }

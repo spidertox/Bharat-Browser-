@@ -251,4 +251,18 @@
     <string name="clear">Clear</string>
     <string name="yes">Yes</string>
     <string name="no">No</string>
+
+    <!-- Update -->
+    <string name="update_title">नया अपडेट उपलब्ध है</string>
+    <string name="update_title_en">New Update Available</string>
+    <string name="update_current_version">वर्तमान संस्करण:</string>
+    <string name="update_current_version_en">Current Version:</string>
+    <string name="update_latest_version">नवीनतम संस्करण:</string>
+    <string name="update_latest_version_en">Latest Version:</string>
+    <string name="update_button">अपडेट करें</string>
+    <string name="update_button_en">Update</string>
+    <string name="update_later">बाद में</string>
+    <string name="update_later_en">Later</string>
+    <string name="update_checking">अपडेट चेक हो रहा है…</string>
+    <string name="update_checking_en">Checking for updates…</string>
 </resources>

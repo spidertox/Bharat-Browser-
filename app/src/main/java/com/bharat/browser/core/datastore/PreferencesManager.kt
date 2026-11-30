@@ -7,6 +7,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.bharat.browser.core.common.Constants
@@ -39,6 +40,11 @@ class PreferencesManager(context: Context) {
         val FONT_SIZE = intPreferencesKey("font_size")
         val BLOCK_THIRD_PARTY_COOKIES = booleanPreferencesKey("block_third_party_cookies")
         val BLOCK_IMAGES = booleanPreferencesKey("block_images")
+        val UPDATE_LAST_CHECK_TIME = longPreferencesKey("update_last_check_time")
+        val UPDATE_LATEST_VERSION = stringPreferencesKey("update_latest_version")
+        val UPDATE_DOWNLOAD_URL = stringPreferencesKey("update_download_url")
+        val UPDATE_RELEASE_NOTES = stringPreferencesKey("update_release_notes")
+        val UPDATE_SKIPPED_VERSION = stringPreferencesKey("update_skipped_version")
     }
 
     private val preferencesFlow: Flow<Preferences> = dataStore.data
@@ -71,6 +77,11 @@ class PreferencesManager(context: Context) {
     val fontSize: Flow<Int> = observe(Keys.FONT_SIZE, Constants.DEFAULT_FONT_SIZE)
     val blockThirdPartyCookies: Flow<Boolean> = observe(Keys.BLOCK_THIRD_PARTY_COOKIES, true)
     val blockImages: Flow<Boolean> = observe(Keys.BLOCK_IMAGES, false)
+    val updateLastCheckTime: Flow<Long> = observe(Keys.UPDATE_LAST_CHECK_TIME, 0L)
+    val updateLatestVersion: Flow<String> = observe(Keys.UPDATE_LATEST_VERSION, "")
+    val updateDownloadUrl: Flow<String> = observe(Keys.UPDATE_DOWNLOAD_URL, "")
+    val updateReleaseNotes: Flow<String> = observe(Keys.UPDATE_RELEASE_NOTES, "")
+    val updateSkippedVersion: Flow<String> = observe(Keys.UPDATE_SKIPPED_VERSION, "")
 
     suspend fun setSelectedLanguage(languageCode: String) {
         update(Keys.SELECTED_LANGUAGE, languageCode)
@@ -118,6 +129,21 @@ class PreferencesManager(context: Context) {
 
     suspend fun setBlockImages(block: Boolean) =
         update(Keys.BLOCK_IMAGES, block)
+
+    suspend fun setUpdateLastCheckTime(time: Long) =
+        update(Keys.UPDATE_LAST_CHECK_TIME, time)
+
+    suspend fun setUpdateLatestVersion(version: String) =
+        update(Keys.UPDATE_LATEST_VERSION, version)
+
+    suspend fun setUpdateDownloadUrl(url: String) =
+        update(Keys.UPDATE_DOWNLOAD_URL, url)
+
+    suspend fun setUpdateReleaseNotes(notes: String) =
+        update(Keys.UPDATE_RELEASE_NOTES, notes)
+
+    suspend fun setUpdateSkippedVersion(version: String) =
+        update(Keys.UPDATE_SKIPPED_VERSION, version)
 
     suspend fun clearAll() {
         dataStore.edit { it.clear() }
