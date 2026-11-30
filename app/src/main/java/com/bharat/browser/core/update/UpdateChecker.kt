@@ -114,12 +114,9 @@ class UpdateChecker private constructor(
     companion object {
         @Volatile private var instance: UpdateChecker? = null
 
-        fun getInstance(
-            preferencesManager: PreferencesManager,
-            okHttpClient: OkHttpClient = OkHttpClient()
-        ): UpdateChecker {
+        fun getInstance(preferencesManager: PreferencesManager): UpdateChecker {
             return instance ?: synchronized(this) {
-                instance ?: UpdateChecker(preferencesManager, okHttpClient).also { instance = it }
+                instance ?: UpdateChecker(preferencesManager, OkHttpClient()).also { instance = it }
             }
         }
     }
