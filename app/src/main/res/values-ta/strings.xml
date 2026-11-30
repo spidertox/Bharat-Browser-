@@ -251,4 +251,11 @@
     <string name="clear">அழி</string>
     <string name="yes">ஆம்</string>
     <string name="no">இல்லை</string>
+
+    <!-- Update -->
+    <string name="update_title">புதுப்பிப்பு கிடைக்கிறது</string>
+    <string name="update_current_version">தற்போதைய பதிப்பு:</string>
+    <string name="update_latest_version">சமீபத்திய பதிப்பு:</string>
+    <string name="update_button">புதுப்பிக்கவும்</string>
+    <string name="update_later">பின்னர்</string>
 </resources>

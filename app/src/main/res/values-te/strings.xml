@@ -251,4 +251,11 @@
     <string name="clear">క్లియర్ చేయండి</string>
     <string name="yes">అవును</string>
     <string name="no">కాదు</string>
+
+    <!-- Update -->
+    <string name="update_title">కొత్త అప్డేట్ అందుబాటులో ఉంది</string>
+    <string name="update_current_version">ప్రస్తుత వెర్షన్:</string>
+    <string name="update_latest_version">తాజా వెర్షన్:</string>
+    <string name="update_button">అప్డేట్ చేయండి</string>
+    <string name="update_later">తరువాత</string>
 </resources>

@@ -251,4 +251,11 @@
     <string name="clear">পরিষ্কার করুন</string>
     <string name="yes">হ্যাঁ</string>
     <string name="no">না</string>
+
+    <!-- Update -->
+    <string name="update_title">নতুন আপডেট পাওয়া গেছে</string>
+    <string name="update_current_version">বর্তমান সংস্করণ:</string>
+    <string name="update_latest_version">সর্বশেষ সংস্করণ:</string>
+    <string name="update_button">আপডেট করুন</string>
+    <string name="update_later">পরে</string>
 </resources>
