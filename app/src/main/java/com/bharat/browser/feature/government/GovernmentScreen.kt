@@ -1,9 +1,10 @@
 package com.bharat.browser.feature.government
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.ContentScale
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -353,11 +354,11 @@ private fun GovLinkCard(
                 contentAlignment = Alignment.Center,
             ) {
                 if (link.logoResId != null) {
-                    androidx.compose.foundation.Image(
+                    Image(
                         painter = painterResource(id = link.logoResId),
                         contentDescription = link.name,
                         modifier = Modifier.size(28.dp),
-                        contentScale = androidx.compose.foundation.layout.ContentScale.Fit,
+                        contentScale = ContentScale.Fit,
                     )
                 } else {
                     Text(
