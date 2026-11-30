@@ -30,6 +30,7 @@ import com.bharat.browser.core.update.UpdateInfo
 import com.bharat.browser.feature.languages.LocaleHelper
 import dagger.hilt.android.AndroidEntryPoint
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -67,7 +68,7 @@ class AppViewModel @Inject constructor(
  */
 @HiltViewModel
 class UpdateViewModel @Inject constructor(
-    preferencesManager: PreferencesManager
+    private val preferencesManager: PreferencesManager
 ) : ViewModel() {
 
     private val updateChecker = UpdateChecker.getInstance(preferencesManager)
@@ -163,9 +164,10 @@ class MainActivity : ComponentActivity() {
                         }
 
                         // Show update dialog if an update is available
-                        if (showDialog && updateInfo != null) {
+                        val currentUpdateInfo = updateInfo
+                        if (showDialog && currentUpdateInfo != null) {
                             UpdateDialog(
-                                updateInfo = updateInfo,
+                                updateInfo = currentUpdateInfo,
                                 onDismiss = { updateViewModel.dismissDialog() },
                                 onSkip = { updateViewModel.skipUpdate() }
                             )

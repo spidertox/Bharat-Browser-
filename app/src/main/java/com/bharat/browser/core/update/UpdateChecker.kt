@@ -2,11 +2,13 @@ package com.bharat.browser.core.update
 
 import com.bharat.browser.core.common.Constants
 import com.bharat.browser.core.datastore.PreferencesManager
-import com.squareup.okhttp3.OkHttpClient
-import com.squareup.okhttp3.Request
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
+import java.io.BufferedReader
+import java.io.InputStreamReader
+import java.net.HttpURLConnection
+import java.net.URL
 
 /**
  * Result of an update check.
@@ -22,11 +24,10 @@ data class UpdateInfo(
  * Checks for app updates by querying the GitHub Releases API.
  *
  * Compares the latest release tag against [Constants.VERSION] and returns
- * [UpdateInfo] with the download URL and release notes when a newer version exists.
+ * [UpdateInfo] describing whether a newer version exists.
  */
 class UpdateChecker private constructor(
-    private val preferencesManager: PreferencesManager,
-    private val okHttpClient: OkHttpClient
+    private val preferencesManager: PreferencesManager
 ) {
 
     private val GITHUB_API = "https://api.github.com/repos/spidertox/Bharat-Browser-/releases/latest"
@@ -37,39 +38,51 @@ class UpdateChecker private constructor(
      */
     suspend fun checkForUpdate(): UpdateInfo {
         return withContext(Dispatchers.Default) {
-            val request = Request.Builder()
-                .url(GITHUB_API)
-                .header("Accept", "application/vnd.github+json")
-                .header("User-Agent", "BharatBrowser-UpdateChecker")
-                .build()
+            try {
+                val url = URL(GITHUB_API)
+                val connection = url.openConnection() as HttpURLConnection
+                connection.requestMethod = "GET"
+                connection.setRequestProperty("Accept", "application/vnd.github+json")
+                connection.setRequestProperty("User-Agent", "BharatBrowser-UpdateChecker")
+                connection.connectTimeout = 10000
+                connection.readTimeout = 10000
 
-            val response = okHttpClient.newCall(request).execute()
-            val body = response.body?.string() ?: ""
-            response.close()
+                val responseCode = connection.responseCode
+                if (responseCode != HttpURLConnection.HTTP_OK) {
+                    connection.disconnect()
+                    UpdateInfo(
+                        latestVersion = "",
+                        downloadUrl = "",
+                        releaseNotes = "",
+                        isUpdateAvailable = false
+                    )
+                } else {
+                    val reader = BufferedReader(InputStreamReader(connection.inputStream))
+                    val response = reader.readText()
+                    reader.close()
+                    connection.disconnect()
 
-            if (!response.isSuccessful) {
+                    val json = JSONObject(response)
+                    val tagName = json.optString("tag_name", "")
+                    val downloadUrl = json.optString("html_url", "")
+                    val releaseNotes = json.optString("body", "")
+
+                    val actualDownloadUrl = extractApkDownloadUrl(json)
+                    val isNewer = isVersionNewer(tagName, Constants.VERSION)
+
+                    UpdateInfo(
+                        latestVersion = tagName,
+                        downloadUrl = actualDownloadUrl.takeIf { it.isNotEmpty() } ?: downloadUrl,
+                        releaseNotes = releaseNotes,
+                        isUpdateAvailable = isNewer && tagName.isNotBlank()
+                    )
+                }
+            } catch (e: Exception) {
                 UpdateInfo(
                     latestVersion = "",
                     downloadUrl = "",
                     releaseNotes = "",
                     isUpdateAvailable = false
-                )
-            } else {
-                val json = JSONObject(body)
-                val tagName = json.optString("tag_name", "")
-                val downloadUrl = json.optString("html_url", "")
-                val releaseNotes = json.optString("body", "")
-
-                // Extract asset download URL if available
-                val actualDownloadUrl = extractApkDownloadUrl(json)
-
-                val isNewer = isVersionNewer(tagName, Constants.VERSION)
-
-                UpdateInfo(
-                    latestVersion = tagName,
-                    downloadUrl = actualDownloadUrl.takeIf { it.isNotEmpty() } ?: downloadUrl,
-                    releaseNotes = releaseNotes,
-                    isUpdateAvailable = isNewer && tagName.isNotBlank()
                 )
             }
         }
@@ -81,9 +94,12 @@ class UpdateChecker private constructor(
             if (assets != null) {
                 for (i in 0 until assets.length()) {
                     val asset = assets.optJSONObject(i)
-                    val name = asset?.optString("name", "")
+                    val name = asset?.optString("name", "") ?: ""
                     if (name.endsWith(".apk")) {
-                        asset.optString("browser_download_url", "")
+                        val url = asset.optString("browser_download_url", "")
+                        if (url.isNotEmpty()) {
+                            return url
+                        }
                     }
                 }
             }
@@ -116,7 +132,7 @@ class UpdateChecker private constructor(
 
         fun getInstance(preferencesManager: PreferencesManager): UpdateChecker {
             return instance ?: synchronized(this) {
-                instance ?: UpdateChecker(preferencesManager, OkHttpClient()).also { instance = it }
+                instance ?: UpdateChecker(preferencesManager).also { instance = it }
             }
         }
     }
