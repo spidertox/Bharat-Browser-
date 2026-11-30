@@ -39,21 +39,14 @@ jobs:
         with:
           gradle-version: '8.5'
 
+      - name: Generate Gradle wrapper
+        run: gradle wrapper --gradle-version 8.5
+
       - name: Run Unit Tests
-        run: |
-          if [ -x "./gradlew" ]; then
-            ./gradlew testDebugUnitTest --stacktrace
-          else
-            gradle testDebugUnitTest --stacktrace
-          fi
+        run: ./gradlew testDebugUnitTest --stacktrace
 
       - name: Assemble Debug APK
-        run: |
-          if [ -x "./gradlew" ]; then
-            ./gradlew assembleDebug --stacktrace
-          else
-            gradle assembleDebug --stacktrace
-          fi
+        run: ./gradlew assembleDebug --stacktrace
 
       - name: Prepare Release Assets
         id: assets

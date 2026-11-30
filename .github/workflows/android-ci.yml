@@ -32,29 +32,17 @@ jobs:
         with:
           gradle-version: '8.5'
 
+      - name: Generate Gradle wrapper
+        run: gradle wrapper --gradle-version 8.5
+
       - name: Run Android Lint
-        run: |
-          if [ -x "./gradlew" ]; then
-            ./gradlew lint --stacktrace
-          else
-            gradle lint --stacktrace
-          fi
+        run: ./gradlew lint --stacktrace
 
       - name: Run Unit Tests
-        run: |
-          if [ -x "./gradlew" ]; then
-            ./gradlew testDebugUnitTest --stacktrace
-          else
-            gradle testDebugUnitTest --stacktrace
-          fi
+        run: ./gradlew testDebugUnitTest --stacktrace
 
       - name: Assemble Debug APK
-        run: |
-          if [ -x "./gradlew" ]; then
-            ./gradlew assembleDebug --stacktrace
-          else
-            gradle assembleDebug --stacktrace
-          fi
+        run: ./gradlew assembleDebug --stacktrace
 
       - name: Upload Debug APK artifact
         uses: actions/upload-artifact@v4
