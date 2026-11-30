@@ -136,7 +136,20 @@ fun SettingsScreen(
                         headlineContent = { Text("Search Engine") },
                         supportingContent = {
                             val current = SearchEngines.findByName(searchEngine)
-                            Text("${current.iconEmoji} ${current.name}")
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (current.logoResId != null) {
+                                    Image(
+                                        painter = painterResource(id = current.logoResId),
+                                        contentDescription = current.name,
+                                        modifier = Modifier.size(20.dp),
+                                        contentScale = ContentScale.Fit,
+                                    )
+                                } else {
+                                    Text(text = current.iconEmoji, fontSize = 18.sp)
+                                }
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Text(text = current.name)
+                            }
                         },
                         trailingContent = {
                             Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "Select")
@@ -148,7 +161,22 @@ fun SettingsScreen(
                     ) {
                         SearchEngines.engines.forEach { engine ->
                             DropdownMenuItem(
-                                text = { Text("${engine.iconEmoji} ${engine.name}") },
+                                text = {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                        if (engine.logoResId != null) {
+                                            Image(
+                                                painter = painterResource(id = engine.logoResId),
+                                                contentDescription = engine.name,
+                                                modifier = Modifier.size(20.dp),
+                                                contentScale = ContentScale.Fit,
+                                            )
+                                        } else {
+                                            Text(text = engine.iconEmoji, fontSize = 18.sp)
+                                        }
+                                        Spacer(modifier = Modifier.width(8.dp))
+                                        Text(text = engine.name)
+                                    }
+                                },
                                 onClick = {
                                     viewModel.setSearchEngine(engine.name)
                                     showSearchEngineMenu = false

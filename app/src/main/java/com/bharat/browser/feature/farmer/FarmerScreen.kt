@@ -1,6 +1,7 @@
 package com.bharat.browser.feature.farmer
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -43,12 +44,15 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.bharat.browser.R
 import com.bharat.browser.core.design.BharatCard
 import com.bharat.browser.core.design.GoldContainerLight
 import com.bharat.browser.core.design.IndianGreen
@@ -519,7 +523,16 @@ private fun FarmerSchemeCard(
                     .background(IndianGreenContainerLight),
                 contentAlignment = Alignment.Center,
             ) {
-                Text(text = scheme.icon, fontSize = 22.sp)
+                if (scheme.logoResId != null) {
+                    Image(
+                        painter = painterResource(id = scheme.logoResId),
+                        contentDescription = scheme.title,
+                        modifier = Modifier.size(26.dp),
+                        contentScale = ContentScale.Fit,
+                    )
+                } else {
+                    Text(text = scheme.icon, fontSize = 22.sp)
+                }
             }
             Spacer(modifier = Modifier.width(12.dp))
             Column(modifier = Modifier.weight(1f)) {

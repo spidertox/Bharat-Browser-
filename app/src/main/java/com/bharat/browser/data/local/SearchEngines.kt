@@ -1,5 +1,6 @@
 package com.bharat.browser.data.local
 
+import com.bharat.browser.R
 import java.net.URLEncoder
 import java.nio.charset.StandardCharsets
 
@@ -9,7 +10,8 @@ import java.nio.charset.StandardCharsets
 data class SearchEngine(
     val name: String,
     val searchUrl: String,
-    val iconEmoji: String
+    val iconEmoji: String,
+    val logoResId: Int? = null,
 )
 
 /**
@@ -21,27 +23,32 @@ object SearchEngines {
         SearchEngine(
             name = "Google",
             searchUrl = "https://www.google.com/search?q=%s",
-            iconEmoji = "🔍"
+            iconEmoji = "🔍",
+            logoResId = R.drawable.google_search,
         ),
         SearchEngine(
             name = "DuckDuckGo",
             searchUrl = "https://duckduckgo.com/?q=%s",
-            iconEmoji = "🦆"
+            iconEmoji = "🦆",
+            logoResId = R.drawable.duckduckgo_search,
         ),
         SearchEngine(
             name = "Bing",
             searchUrl = "https://www.bing.com/search?q=%s",
-            iconEmoji = "🅱️"
+            iconEmoji = "🅱️",
+            logoResId = R.drawable.bing_search,
         ),
         SearchEngine(
             name = "Yahoo",
             searchUrl = "https://search.yahoo.com/search?p=%s",
-            iconEmoji = "🟣"
+            iconEmoji = "🟣",
+            logoResId = R.drawable.yahoo_search,
         ),
         SearchEngine(
             name = "Ecosia",
             searchUrl = "https://www.ecosia.org/search?q=%s",
-            iconEmoji = "🌱"
+            iconEmoji = "🌱",
+            logoResId = R.drawable.ecosia_search,
         )
     )
 

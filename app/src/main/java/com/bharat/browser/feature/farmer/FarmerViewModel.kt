@@ -1,6 +1,7 @@
 package com.bharat.browser.feature.farmer
 
 import androidx.lifecycle.ViewModel
+import com.bharat.browser.R
 import com.bharat.browser.data.local.IndianStatesData
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -32,6 +33,7 @@ data class FarmerSchemeItem(
     val description: String,
     val url: String,
     val icon: String,
+    val logoResId: Int? = null,
 )
 
 /**
@@ -87,6 +89,7 @@ class FarmerViewModel @Inject constructor() : ViewModel() {
             description = "Affordable short-term credit for seeds, fertilizers, and farm needs.",
             url = "https://www.myscheme.gov.in/schemes/kcc",
             icon = "💳",
+            logoResId = R.drawable.shortcut_kisan_card,
         ),
     )
 

@@ -2,6 +2,7 @@ package com.bharat.browser.feature.home
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.bharat.browser.R
 import com.bharat.browser.core.common.Constants
 import com.bharat.browser.core.database.dao.HistoryDao
 import com.bharat.browser.core.database.entity.HistoryEntity
@@ -21,7 +22,8 @@ data class QuickShortcut(
     val title: String,
     val url: String,
     val badgeText: String,
-    val accentColorHex: Long
+    val accentColorHex: Long,
+    val logoResId: Int? = null,
 )
 
 @HiltViewModel
@@ -57,37 +59,43 @@ class HomeViewModel @Inject constructor(
             title = "Google",
             url = "https://www.google.com",
             badgeText = "G",
-            accentColorHex = 0xFF4285F4
+            accentColorHex = 0xFF4285F4,
+            logoResId = R.drawable.shortcut_google,
         ),
         QuickShortcut(
             title = "YouTube",
             url = "https://www.youtube.com",
             badgeText = "YT",
-            accentColorHex = 0xFFFF0000
+            accentColorHex = 0xFFFF0000,
+            logoResId = R.drawable.shortcut_youtube,
         ),
         QuickShortcut(
             title = "Facebook",
             url = "https://www.facebook.com",
             badgeText = "f",
-            accentColorHex = 0xFF1877F2
+            accentColorHex = 0xFF1877F2,
+            logoResId = R.drawable.shortcut_facebook,
         ),
         QuickShortcut(
             title = "Wikipedia",
             url = "https://www.wikipedia.org",
             badgeText = "W",
-            accentColorHex = 0xFF3366CC
+            accentColorHex = 0xFF3366CC,
+            logoResId = R.drawable.shortcut_wikipedia,
         ),
         QuickShortcut(
             title = "Amazon",
             url = "https://www.amazon.in",
             badgeText = "A",
-            accentColorHex = 0xFFFF9900
+            accentColorHex = 0xFFFF9900,
+            logoResId = R.drawable.shortcut_amazon,
         ),
         QuickShortcut(
             title = "Twitter",
             url = "https://x.com",
             badgeText = "X",
-            accentColorHex = 0xFF1DA1F2
+            accentColorHex = 0xFF1DA1F2,
+            logoResId = R.drawable.shortcut_x,
         )
     )
 

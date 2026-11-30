@@ -419,11 +419,20 @@ private fun QuickShortcutCard(
                     .background(Color(shortcut.accentColorHex).copy(alpha = 0.14f)),
                 contentAlignment = Alignment.Center
             ) {
-                Text(
-                    text = shortcut.badgeText,
-                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                    color = Color(shortcut.accentColorHex)
-                )
+                if (shortcut.logoResId != null) {
+                    Image(
+                        painter = painterResource(id = shortcut.logoResId),
+                        contentDescription = shortcut.title,
+                        modifier = Modifier.size(24.dp),
+                        contentScale = ContentScale.Fit,
+                    )
+                } else {
+                    Text(
+                        text = shortcut.badgeText,
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                        color = Color(shortcut.accentColorHex)
+                    )
+                }
             }
             Spacer(modifier = Modifier.height(6.dp))
             Text(

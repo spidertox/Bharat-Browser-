@@ -42,6 +42,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -350,10 +351,19 @@ private fun GovLinkCard(
                     .background(SaffronContainerLight),
                 contentAlignment = Alignment.Center,
             ) {
-                Text(
-                    text = link.icon,
-                    fontSize = 24.sp,
-                )
+                if (link.logoResId != null) {
+                    androidx.compose.foundation.Image(
+                        painter = painterResource(id = link.logoResId),
+                        contentDescription = link.name,
+                        modifier = Modifier.size(28.dp),
+                        contentScale = androidx.compose.foundation.layout.ContentScale.Fit,
+                    )
+                } else {
+                    Text(
+                        text = link.icon,
+                        fontSize = 24.sp,
+                    )
+                }
             }
 
             Spacer(modifier = Modifier.width(12.dp))

@@ -1,6 +1,7 @@
 package com.bharat.browser.feature.student
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -56,6 +57,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.bharat.browser.core.database.entity.NoteEntity
@@ -69,6 +72,7 @@ import com.bharat.browser.core.design.PureWhite
 import com.bharat.browser.core.design.Saffron
 import com.bharat.browser.core.design.SaffronContainerLight
 import com.bharat.browser.core.design.SectionHeader
+import com.bharat.browser.R
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -78,15 +82,16 @@ private data class ExamShortcut(
     val subtitle: String,
     val url: String,
     val icon: String,
+    val logoResId: Int? = null,
 )
 
 private val EXAM_SHORTCUTS = listOf(
-    ExamShortcut("UPSC", "Civil Services", "https://www.upsc.gov.in", "📝"),
+    ExamShortcut("UPSC", "Civil Services", "https://www.upsc.gov.in", "📝", R.drawable.upsc_gov_in),
     ExamShortcut("SSC", "Staff Selection", "https://ssc.nic.in", "📋"),
     ExamShortcut("Railway", "RRB Recruitment", "https://www.rrbcdg.gov.in", "🚂"),
     ExamShortcut("Banking", "IBPS Exams", "https://www.ibps.in", "🏦"),
-    ExamShortcut("NEET", "Medical Entrance", "https://neet.nta.nic.in", "🩺"),
-    ExamShortcut("JEE", "Engineering Entrance", "https://jeemain.nta.nic.in", "⚙️"),
+    ExamShortcut("NEET", "Medical Entrance", "https://neet.nta.nic.in", "🩺", R.drawable.shortcut_neet),
+    ExamShortcut("JEE", "Engineering Entrance", "https://jeemain.nta.nic.in", "⚙️", R.drawable.shortcut_jee),
 )
 
 private fun subjectEmoji(subject: String): String = when (subject) {
@@ -524,7 +529,16 @@ private fun ExamShortcutCard(
                     .background(IndianGreenContainerLight),
                 contentAlignment = Alignment.Center,
             ) {
-                Text(text = exam.icon, fontSize = 20.sp)
+                if (exam.logoResId != null) {
+                    Image(
+                        painter = painterResource(id = exam.logoResId),
+                        contentDescription = exam.name,
+                        modifier = Modifier.size(24.dp),
+                        contentScale = ContentScale.Fit,
+                    )
+                } else {
+                    Text(text = exam.icon, fontSize = 20.sp)
+                }
             }
             Spacer(modifier = Modifier.width(10.dp))
             Column(modifier = Modifier.weight(1f)) {
