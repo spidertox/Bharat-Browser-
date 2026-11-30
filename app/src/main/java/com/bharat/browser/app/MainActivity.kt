@@ -67,9 +67,10 @@ class AppViewModel @Inject constructor(
  */
 @HiltViewModel
 class UpdateViewModel @Inject constructor(
-    preferencesManager: PreferencesManager,
-    updateChecker: UpdateChecker
+    preferencesManager: PreferencesManager
 ) : ViewModel() {
+
+    private val updateChecker = UpdateChecker.getInstance(preferencesManager)
 
     private val _updateInfo = MutableStateFlow<UpdateInfo?>(null)
     val updateInfo: StateFlow<UpdateInfo?> = _updateInfo.asStateFlow()
